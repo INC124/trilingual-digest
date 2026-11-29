@@ -1,123 +1,123 @@
 {
-  "date": "2026-11-29",
-  "angle": "歷史上同月同日（11月29日 / November 29）的真實事件或文化里程碑",
+  "date": "2026-11-30",
+  "angle": "貼近日常的生活文化與飲食小故事",
   "en": {
     "level": "GEPT Intermediate",
-    "source_note": "Tokyo Public Art and Winter Culture",
-    "title": "Discovering Tokyo's Public Art and Winter Festive Scenes",
-    "zh_title": "探索東京公共藝術與冬季節慶街景",
-    "content": "Walking through Tokyo during late November offers travelers a wonderful chance to experience the city's vibrant public art festivals. Urban spaces across the capital transform into large outdoor galleries, featuring creative installations by modern artists, architects, and designers.\n\nAt the same time, luxurious winter markets light up neighborhoods like Azabudai Hills with festive foods and seasonal cheer. Visitors can enjoy warm drinks and festive treats while exploring these beautifully designed public areas before the year comes to an end.",
-    "audio_text": "Walking through Tokyo during late November offers travelers a wonderful chance to experience the city's vibrant public art festivals. Urban spaces across the capital transform into large outdoor galleries, featuring creative installations by modern artists, architects, and designers. At the same time, luxurious winter markets light up neighborhoods like Azabudai Hills with festive foods and seasonal cheer. Visitors can enjoy warm drinks and festive treats while exploring these beautifully designed public areas before the year comes to an end.",
-    "translation": "在十一月下旬漫步於東京，能為旅客提供絕佳機會，體驗該市充滿活力的公共藝術節。首都各處的城市空間轉變為大型戶外藝廊，展出由現代藝術家、建築師與設計師所創作的創意裝置藝術。同時，奢華的冬季市集以節慶美食與季節歡樂點亮了麻布台之丘等街區。遊客可以在今年結束前，一邊探索這些設計精美的公共區域，一邊享用熱飲與應景點心。",
+    "source_note": "Spoon & Tamago",
+    "title": "Inside Tokyo's OrySnack Where Robot Bartenders Serve Drinks",
+    "zh_title": "走入東京機器人酒吧：體驗遠距操作的溫暖日常",
+    "content": "As the sun sets over Tokyo, narrow alleyways are traditionally illuminated by the glowing lights of cozy snack bars known as sunakku. However, one unique establishment named OrySnack offers a completely different experience for evening visitors. Instead of human hosts, six small humanoid robots stand behind the counter, pouring drinks and welcoming customers with bright, gentle expressions.\n\nBehind these metal bodies are real human operators working from their own homes. Through advanced technology, they control the robots remotely, allowing people with severe physical disabilities to connect with society and chat with patrons. This creative setup turns a simple night out into a meaningful human encounter, blending modern innovation with Tokyo's classic nightlife culture.",
+    "audio_text": "As the sun sets over Tokyo, narrow alleyways are traditionally illuminated by the glowing lights of cozy snack bars known as sunakku. However, one unique establishment named OrySnack offers a completely different experience for evening visitors. Instead of human hosts, six small humanoid robots stand behind the counter, pouring drinks and welcoming customers with bright, gentle expressions. Behind these metal bodies are real human operators working from their own homes. Through advanced technology, they control the robots remotely, allowing people with severe physical disabilities to connect with society and chat with patrons. This creative setup turns a simple night out into a meaningful human encounter, blending modern innovation with Tokyo's classic nightlife culture.",
+    "translation": "當夕陽西下籠罩東京時，狹窄的巷弄通常會被稱為「sunakku」的舒適小酒吧所散發出的溫暖燈光所照亮。然而，一家名為 OrySnack 的獨特店鋪為夜間來訪的顧客帶來了完全不同的體驗。這裡沒有人類招待員，櫃檯後方站著六個小型人形機器人，它們以明亮溫柔的表情為客人倒酒並親切打招呼。\n\n在這些金屬軀殼背後，是由在家工作的真實人類操作員所驅動。透過先進技術，他們能遠端操控機器人，讓身心障礙的朋友得以融入社會並與顧客交流。這種創意的安排，將簡單的夜間外出轉化為深具意義的人際相遇，完美融合了現代創新與東京經典的夜生活文化。",
     "vocab": [
       {
-        "word": "transform",
+        "word": "illuminate",
         "pos": "v.",
-        "meaning": "轉變、變形",
-        "example": "Urban spaces across the capital transform into large outdoor galleries.",
-        "example_zh": "首都各處的城市空間轉變為大型戶外藝廊。"
+        "meaning": "照亮、闡明",
+        "example": "Streetlights illuminate the narrow alleyways at night.",
+        "example_zh": "路燈在夜間照亮了狹窄的巷弄。"
       },
       {
-        "word": "installation",
+        "word": "establishment",
         "pos": "n.",
-        "meaning": "裝置藝術、安裝",
-        "example": "The exhibition features creative installations by modern artists.",
-        "example_zh": "該展覽展出由現代藝術家創作的創意裝置藝術。"
+        "meaning": "機構、店鋪、建立",
+        "example": "The small café is a popular establishment in the neighborhood.",
+        "example_zh": "這間小咖啡館是鄰里間受歡迎的店鋪。"
       },
       {
-        "word": "neighborhood",
+        "word": "remotely",
+        "pos": "adv.",
+        "meaning": "遠端地、遙遠地",
+        "example": "Many employees prefer working remotely from home.",
+        "example_zh": "許多員工偏好在家遠端工作。"
+      },
+      {
+        "word": "encounter",
         "pos": "n.",
-        "meaning": "街區、鄰近地區",
-        "example": "Winter markets light up neighborhoods with festive cheer.",
-        "example_zh": "冬季市集以節慶歡樂點亮了各個街區。"
-      },
-      {
-        "word": "festive",
-        "pos": "adj.",
-        "meaning": "節慶的、歡樂的",
-        "example": "Visitors can enjoy warm drinks and festive treats.",
-        "example_zh": "遊客可以享用熱飲與應景點心。"
+        "meaning": "相遇、遭遇",
+        "example": "The unexpected encounter with an old friend made her day.",
+        "example_zh": "與老朋友的出乎意料相遇讓她度過美好的一天。"
       }
     ]
   },
   "ja": {
     "level": "JLPT N3",
-    "source_note": "日本レコード大賞と音楽文化",
-    "title": "年末の音楽文化を彩る日本レコード大賞の歴史",
-    "zh_title": "點綴年末音樂文化的日本唱片大賞歷史",
-    "content": "<ruby>日本<rt>にほん</rt></ruby><ruby>音楽<rt>おんがく</rt></ruby>の<ruby>世界<rt>せかい</rt></ruby>では、<ruby>毎年<rt>まいとし</rt></ruby><ruby>年末<rt>ねんまつ</rt></ruby>に<ruby>向<rt>む</rt></ruby>けて<ruby>様々<rt>さまざま</rt></ruby>な<ruby>音楽<rt>おんがく</rt></ruby><ruby>賞<rt>しょう</rt></ruby>の<ruby>発表<rt>はっぴょう</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われます。その<ruby>中<rt>なか</rt></ruby>でも<ruby>歴史<rt>れきし</rt></ruby>のある「<ruby>日本<rt>にほん</rt></ruby><ruby>年間<rt>ねんかん</rt></ruby><ruby>大賞<rt>たいしょう</rt></ruby>」に<ruby>似<rt>に</rt></ruby>た<ruby>名誉<rt>めいよ</rt></ruby>ある<ruby>賞<rt>しょう</rt></ruby>は、<ruby>時代<rt>じだい</rt></ruby>を<ruby>代表<rt>だいひょう</rt></ruby>する<ruby>楽曲<rt>がっきょく</rt></ruby>を<ruby>称<rt>たた</rt></ruby>えてきました。\n\n1959<ruby>年<rt>ねん</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まったこの<ruby>伝統的<rt>でんとうてき</rt></ruby>な<ruby>音楽<rt>おんがく</rt></ruby><ruby>賞<rt>しょう</rt></ruby>は、<ruby>芸術性<rt>げいじゅつせい</rt></ruby>や<ruby>大衆性<rt>たいしゅうせい</rt></ruby>を<ruby>基準<rt>きじゅん</rt></ruby>にその<ruby>年<rt>とし</rt></ruby>の<ruby>優秀<rt>ゆうしゅう</rt></ruby>な<ruby>作品<rt>さくひん</rt></ruby>を<ruby>選<rt>えら</rt></ruby>びます。<ruby>近年<rt>きんねん</rt></ruby>では<ruby>海外<rt>かいがい</rt></ruby>のアーティストも<ruby>優秀<rt>ゆうしゅう</rt></ruby><ruby>作品<rt>さくひん</rt></ruby><ruby>賞<rt>しょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>り、<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>通<rt>とお</rt></ruby>じた<ruby>文化<rt>ぶんか</rt></ruby><ruby>交流<rt>こうりゅう</rt></ruby>がますます<ruby>活発<rt>かっぱつ</rt></ruby>になっています。",
-    "audio_text": "日本音楽の世界では、毎年年末に向けて様々な音楽賞の発表が行われます。その中でも歴史のある「日本年間大賞」に似た名誉ある賞は、時代を代表する楽曲を称えてきました。1959年から始まったこの伝統的な音楽賞は、芸術性や大衆性を基準にその年の優秀な作品を選びます。近年では海外のアーティストも優秀作品賞を受け取り、音楽を通じた文化交流がますます活発になっています。",
-    "translation": "在日本音樂界中，每年年末都會進行各種音樂獎項的發表。其中歷史悠久且備受榮譽的獎項，一直以來都在讚揚代表時代的歌曲。自1959年開始的這個傳統音樂獎，以藝術性與大眾性為標準選出該年度的優秀作品。近年來，海外藝人也獲得了優秀作品獎，透過音樂進行的文化交流變得越來越活躍。",
+    "source_note": "KBS World 日文文化",
+    "title": "韓国を訪れる外国人観光客が初めて年間2000万人を突破",
+    "zh_title": "訪韓外國旅客突破兩千萬：仁川機場熱鬧迎賓",
+    "content": "<ruby>韓国<rt>かんこく</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れる<ruby>外国人<rt>がいこくじん</rt></ruby><ruby>観光客<rt>かんこうきゃく</rt></ruby>が、はじめて<ruby>年間<rt>ねんかん</rt></ruby>2000<ruby>万人<rt>万にん</rt></ruby>を<ruby>突破<rt>とっぱ</rt></ruby>しました。これを<ruby>祝<rt>いわ</rt></ruby>うため、<ruby>仁川<rt>いんせん</rt></ruby><ruby>空港<rt>くうこう</rt></ruby>では<ruby>盛大<rt>せいだい</rt></ruby>な<ruby>記念<rt>きねん</rt></ruby><ruby>行事<rt>ぎょうじ</rt></ruby>が<ruby>開<rt>ひら</rt></ruby>かれ、<ruby>現地<rt>げんち</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きな<ruby>活気<rt>かっき</rt></ruby>に<ruby>包<rt>つつ</rt></ruby>まれました。\n\n<ruby>会場<rt>かいじょう</rt></ruby>では、<ruby>政府<rt>せいふ</rt></ruby>の<ruby>関係者<rt>かんけいしゃ</rt></ruby>がフランスから<ruby>来<rt>き</rt></ruby>た<ruby>観光客<rt>かんこうきゃく</rt></ruby>に<ruby>花束<rt>はなたば</rt></ruby>を<ruby>贈<rt>おく</rt></ruby>り、<ruby>温<rt>あたた</rt></ruby>かく<ruby>出迎<rt>でむか</rt></ruby>えました。<ruby>地元<rt>じもと</rt></ruby>の<ruby>音楽<rt>おんがく</rt></ruby>バンドによる<ruby>祝賀<rt>しゅくが</rt></ruby><ruby>公演<rt>こうえん</rt></ruby>も<ruby>行<rt>おこな</rt></ruby>われ、<ruby>集<rt>あつ</rt></ruby>まった<ruby>人々<rt>ひとびと</rt></ruby>はみんなで<ruby>大勢<rt>おおぜい</rt></ruby>の<ruby>成功<rt>せいこう</rt></ruby>を<ruby>喜<rt>よろこ</rt></ruby>びました。",
+    "audio_text": "韓国を訪れる外国人観光客が、はじめて年間2000万人を突破しました。これを祝うため、仁川空港では盛大な記念行事が開かれ、現地は大きな活気に包まれました。会場では、政府の関係者がフランスから来た観光客に花束を贈り、温かく出迎えました。地元の音楽バンドによる祝賀公演も行われ、集まった人々はみんなで大勢の成功を喜びました。",
+    "translation": "造訪南韓國的外國觀光客首次突破每年兩千萬人次。為了慶祝這一里程碑，仁川機場舉行了盛大的紀念活動，現場充滿了熱鬧的氣氛。在會場上，政府相關人員向來自法國的觀光客獻上花束，給予溫暖的歡迎。當地音樂樂團也進行了慶祝演出，聚集的人們一同分享了這項成就的喜悅。",
     "vocab": [
       {
-        "word": "発表（はっぴょう）",
-        "pos": "名詞",
-        "meaning": "發表、公佈",
-        "example": "新しい音楽賞の受賞者が発表されました。",
-        "example_zh": "新音樂獎的得獎者已經公佈了。"
+        "word": "訪れる（おとずれる）",
+        "pos": "動詞",
+        "meaning": "造訪、訪問",
+        "example": "多くの観光客がその美しい町を訪れる。",
+        "example_zh": "許多觀光客造訪那個美麗的小鎮。"
       },
       {
-        "word": "歴史（れきし）",
-        "pos": "名詞",
-        "meaning": "歷史",
-        "example": "この音楽賞は長い歴史を持っています。",
-        "example_zh": "這個音樂獎擁有悠久的歷史。"
+        "word": "突破（とっぱ）",
+        "pos": "名詞・動詞",
+        "meaning": "突破",
+        "example": "今年の売上は目標を突破した。",
+        "example_zh": "今年的銷售額突破了目標。"
       },
       {
-        "word": "基準（きじゅん）",
+        "word": "花束（はなたば）",
         "pos": "名詞",
-        "meaning": "標準、基準",
-        "example": "芸術性や大衆性を基準に選ばれます。",
-        "example_zh": "以藝術性與大眾性為標準來選出。"
+        "meaning": "花束",
+        "example": "彼女は卒業式で美しい花束をもらった。",
+        "example_zh": "她在畢業典禮上收到了美麗的花束。"
       },
       {
-        "word": "活発（かっぱつ）",
-        "pos": "形容動詞",
-        "meaning": "活躍的",
-        "example": "文化交流がますます活発になっています。",
-        "example_zh": "文化交流變得越來越活躍。"
+        "word": "出迎える（でむかえる）",
+        "pos": "動詞",
+        "meaning": "迎接、迎接",
+        "example": "駅まで友だちを出迎えに行った。",
+        "example_zh": "我到車站去迎接朋友。"
       }
     ]
   },
   "vi": {
     "level": "CEFR B1",
-    "source_note": "Hoạt động hỗ trợ y tế và nhà lưu trú cộng đồng",
-    "title": "Những tấm lòng sẻ chia trong hành trình chữa bệnh tại thành phố",
-    "zh_title": "城市中醫療旅程裡的溫暖守望與分享",
-    "content": "Giữa nhộn nhịp của cuộc sống đô thị, nhiều câu chuyện ấm áp về tình người vẫn luôn hiện hữu. Những nhà lưu trú miễn phí và các suất ăn từ thiện được duy trì đều đặn nhờ sự đóng góp của những người bình dị nhưng giàu lòng nhân ái. Họ có thể không dư dả về tài chính, nhưng luôn sẵn sàng sẻ chia khó khăn với bệnh nhân nghèo. Những hành động thiết thực này không chỉ giúp giảm bớt gánh nặng kinh tế cho các gia đình ở xa đến chữa bệnh, mà còn lan tỏa năng lượng tích cực trong cộng đồng. Sự chung tay của mọi người tạo nên một điểm tựa vững chắc, giúp những mảnh đời kém may mắn vượt qua giai đoạn thử thách.",
-    "audio_text": "Giữa nhộn nhịp của cuộc sống đô thị, nhiều câu chuyện ấm áp về tình người vẫn luôn hiện hữu. Những nhà lưu trú miễn phí và các suất ăn từ thiện được duy trì đều đặn nhờ sự đóng góp của những người bình dị nhưng giàu lòng nhân ái. Họ có thể không dư dả về tài chính, nhưng luôn sẵn sàng sẻ chia khó khăn với bệnh nhân nghèo. Những hành động thiết thực này không chỉ giúp giảm bớt gánh nặng kinh tế cho các gia đình ở xa đến chữa bệnh, mà còn lan tỏa năng lượng tích cực trong cộng đồng. Sự chung tay của mọi người tạo nên một điểm tựa vững chắc, giúp những mảnh đời kém may mắn vượt qua giai đoạn thử thách.",
-    "translation": "在喧囂的都市生活中，許多關於人情味的溫暖故事始終存在。免費的收容住所與愛心餐點，在那些生活樸實卻富有愛心的人們貢獻下得以定期維持。他們或許在經濟上並不富裕，但總是準備好與貧困患者分擔困難。這些實際的行動不僅幫助遠道而來治病的家庭減輕了經濟負擔，也在社區中傳遞了積極的正能量。眾人的攜手合作打造了一個堅實的依靠，幫助那些不幸的人們度過充滿挑戰的時期。",
+    "source_note": "Người Việt",
+    "title": "Nhiều người Mỹ sử dụng ứng dụng di động để tiết kiệm tiền đi chợ",
+    "zh_title": "美國民眾善用手機應用程式節省日常雜貨開銷",
+    "content": "Giữa lúc giá cả thực phẩm ngày càng tăng cao, nhiều gia đình tại Mỹ đang tìm kiếm những phương pháp thông minh để quản lý chi tiêu hằng ngày. Thay vì mua sắm theo thói quen cũ, họ bắt đầu cài đặt các ứng dụng di động chuyên dụng để so sánh giá cả và tìm kiếm các chương trình giảm giá tại siêu thị. Những công cụ kỹ thuật số này giúp người tiêu dùng dễ dàng lập danh sách mua sắm và theo dõi ngân sách một cách hiệu quả. Nhờ sự hỗ trợ từ công nghệ, các bà nội trợ có thể tiết kiệm được một khoản tiền đáng kể mỗi tháng, giảm bớt áp lực tài chính trong cuộc sống hiện đại.",
+    "audio_text": "Giữa lúc giá cả thực phẩm ngày càng tăng cao, nhiều gia đình tại Mỹ đang tìm kiếm những phương pháp thông minh để quản lý chi tiêu hằng ngày. Thay vì mua sắm theo thói quen cũ, họ bắt đầu cài đặt các ứng dụng di động chuyên dụng để so sánh giá cả và tìm kiếm các chương trình giảm giá tại siêu thị. Những công cụ kỹ thuật số này giúp người tiêu dùng dễ dàng lập danh sách mua sắm và theo dõi ngân sách một cách hiệu quả. Nhờ sự hỗ trợ từ công nghệ, các bà nội trợ có thể tiết kiệm được một khoản tiền đáng kể mỗi tháng, giảm bớt áp lực tài chính trong cuộc sống hiện đại.",
+    "translation": "在食品價格不斷上漲之際，許多美國家庭正在尋找聰明的方法來管理日常開支。他們不再依循舊習慣購物，而是開始安裝專門的手機應用程式來比價，並尋找超市裡的折扣優惠。這些數位工具幫助消費者輕鬆列出購物清單並有效追蹤預算。在科技的協助下，家庭主婦每個月可以省下一筆可觀的金額，減輕了現代生活中的財務壓力。",
     "vocab": [
       {
-        "word": "nhân ái",
-        "pos": "adj.",
-        "meaning": "仁愛、慈悲",
-        "example": "Những người bình dị nhưng giàu lòng nhân ái luôn giúp đỡ người khác.",
-        "example_zh": "生活樸實卻富有愛心的人總是幫助他人。"
-      },
-      {
-        "word": "gánh nặng",
+        "word": "thực phẩm",
         "pos": "n.",
-        "meaning": "負擔",
-        "example": "Điều này giúp giảm bớt gánh nặng kinh tế cho các gia đình nghèo.",
-        "example_zh": "這有助於減輕貧困家庭的經濟負擔。"
+        "meaning": "食品、食物",
+        "example": "Gia đình tôi luôn mua thực phẩm tươi sống ở chợ địa phương.",
+        "example_zh": "我的家人總是在當地市場買新鮮食品。"
       },
       {
-        "word": "tích cực",
-        "pos": "adj.",
-        "meaning": "積極的、正面的",
-        "example": "Hành động đẹp lan tỏa năng lượng tích cực trong cộng đồng.",
-        "example_zh": "美好的行動在社區中傳遞了正能量。"
+        "word": "so sánh",
+        "pos": "v.",
+        "meaning": "比較",
+        "example": "Bạn nên so sánh giá cả trước khi quyết định mua món đồ này.",
+        "example_zh": "你應該在決定買這件物品之前先比價。"
       },
       {
-        "word": "điểm tựa",
+        "word": "người tiêu dùng",
         "pos": "n.",
-        "meaning": "依靠、支柱",
-        "example": "Sự chung tay của mọi người tạo nên một điểm tựa vững chắc.",
-        "example_zh": "眾人的攜手合作打造了一個堅實的依靠。"
+        "meaning": "消費者",
+        "example": "Quyền lợi của người tiêu dùng luôn được đặt lên hàng đầu.",
+        "example_zh": "消費者的權益總是放在第一位。"
+      },
+      {
+        "word": "áp lực",
+        "pos": "n.",
+        "meaning": "壓力",
+        "example": "Cô ấy phải chịu nhiều áp lực trong công việc hàng ngày.",
+        "example_zh": "她在日常工作中承受了許多壓力。"
       }
     ]
   },
-  "article_id": "2026-11-29",
+  "article_id": "2026-11-30",
   "is_test": false
 }
