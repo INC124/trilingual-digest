@@ -1,123 +1,124 @@
 {
-  "date": "2026-11-30",
-  "angle": "貼近日常的生活文化與飲食小故事",
+  "date": "2026-12-01",
+  "angle": "節慶習俗、季節更迭與地方風情",
   "en": {
     "level": "GEPT Intermediate",
-    "source_note": "Spoon & Tamago",
-    "title": "Inside Tokyo's OrySnack Where Robot Bartenders Serve Drinks",
-    "zh_title": "走入東京機器人酒吧：體驗遠距操作的溫暖日常",
-    "content": "As the sun sets over Tokyo, narrow alleyways are traditionally illuminated by the glowing lights of cozy snack bars known as sunakku. However, one unique establishment named OrySnack offers a completely different experience for evening visitors. Instead of human hosts, six small humanoid robots stand behind the counter, pouring drinks and welcoming customers with bright, gentle expressions.\n\nBehind these metal bodies are real human operators working from their own homes. Through advanced technology, they control the robots remotely, allowing people with severe physical disabilities to connect with society and chat with patrons. This creative setup turns a simple night out into a meaningful human encounter, blending modern innovation with Tokyo's classic nightlife culture.",
-    "audio_text": "As the sun sets over Tokyo, narrow alleyways are traditionally illuminated by the glowing lights of cozy snack bars known as sunakku. However, one unique establishment named OrySnack offers a completely different experience for evening visitors. Instead of human hosts, six small humanoid robots stand behind the counter, pouring drinks and welcoming customers with bright, gentle expressions. Behind these metal bodies are real human operators working from their own homes. Through advanced technology, they control the robots remotely, allowing people with severe physical disabilities to connect with society and chat with patrons. This creative setup turns a simple night out into a meaningful human encounter, blending modern innovation with Tokyo's classic nightlife culture.",
-    "translation": "當夕陽西下籠罩東京時，狹窄的巷弄通常會被稱為「sunakku」的舒適小酒吧所散發出的溫暖燈光所照亮。然而，一家名為 OrySnack 的獨特店鋪為夜間來訪的顧客帶來了完全不同的體驗。這裡沒有人類招待員，櫃檯後方站著六個小型人形機器人，它們以明亮溫柔的表情為客人倒酒並親切打招呼。\n\n在這些金屬軀殼背後，是由在家工作的真實人類操作員所驅動。透過先進技術，他們能遠端操控機器人，讓身心障礙的朋友得以融入社會並與顧客交流。這種創意的安排，將簡單的夜間外出轉化為深具意義的人際相遇，完美融合了現代創新與東京經典的夜生活文化。",
+    "source_note": "SoraNews24 / Tokyo Weekender",
+    "title": "Tokyo Prepares to Say Goodbye to the Iconic Suica Penguin Statue",
+    "zh_title": "東京準備向標誌性的西瓜卡企鵝雕像告別",
+    "content": "As December begins, commuters in Tokyo are noticing a bittersweet shift at local train stations. The beloved Suica Penguin statue, which has greeted millions of busy travelers near the gates for years, is preparing for its official removal. JR East announced that the famous mascot is graduating from its post, marking the end of an era for daily commuters who relied on the prepaid card for their morning rides.\n\nFans and daily passengers have been stopping by the bronze figure to take final photos before the relocation. While the exact details of its future home remain unconfirmed, the departure reminds locals how quickly familiar urban landscapes can change. For many residents, the penguin was more than just a transit symbol; it was a friendly face amid the fast pace of city life.",
+    "audio_text": "As December begins, commuters in Tokyo are noticing a bittersweet shift at local train stations. The beloved Suica Penguin statue, which has greeted millions of busy travelers near the gates for years, is preparing for its official removal. JR East announced that the famous mascot is graduating from its post, marking the end of an era for daily commuters who relied on the prepaid card for their morning rides. Fans and daily passengers have been stopping by the bronze figure to take final photos before the relocation. While the exact details of its future home remain unconfirmed, the departure reminds locals how quickly familiar urban landscapes can change. For many residents, the penguin was more than just a transit symbol; it was a friendly face amid the fast pace of city life.",
+    "translation": "隨著12月的開始，東京的通勤族注意到當地車站出現了令人百感交集的轉變。這座深受喜愛、多年來在閘門附近迎接無數忙碌旅客的Suica企鵝雕像，正準備進行官方的移除作業。東日本旅客鐵路公司宣布，這隻著名的吉祥物將從它的崗位上「畢業」，這標誌著依靠該預付卡進行早晨通勤的時代畫下了句點。粉絲和日常乘客紛紛在搬遷前駐足於這座青銅雕像旁拍攝最後的照片。雖然其未來去向的確切細節尚未證實，但這次的離開提醒了當地人熟悉的都市景觀變化得有多快。對許多居民而言，這隻企鵝不只是一個交通象徵，更是快節奏城市生活中的一張友善面孔。",
     "vocab": [
       {
-        "word": "illuminate",
-        "pos": "v.",
-        "meaning": "照亮、闡明",
-        "example": "Streetlights illuminate the narrow alleyways at night.",
-        "example_zh": "路燈在夜間照亮了狹窄的巷弄。"
-      },
-      {
-        "word": "establishment",
+        "word": "commuter",
         "pos": "n.",
-        "meaning": "機構、店鋪、建立",
-        "example": "The small café is a popular establishment in the neighborhood.",
-        "example_zh": "這間小咖啡館是鄰里間受歡迎的店鋪。"
+        "meaning": "通勤族",
+        "example": "Thousands of commuters pass through this station every morning.",
+        "example_zh": "每天早晨有數千名通勤族通過這個車站。"
       },
       {
-        "word": "remotely",
-        "pos": "adv.",
-        "meaning": "遠端地、遙遠地",
-        "example": "Many employees prefer working remotely from home.",
-        "example_zh": "許多員工偏好在家遠端工作。"
-      },
-      {
-        "word": "encounter",
+        "word": "mascot",
         "pos": "n.",
-        "meaning": "相遇、遭遇",
-        "example": "The unexpected encounter with an old friend made her day.",
-        "example_zh": "與老朋友的出乎意料相遇讓她度過美好的一天。"
+        "meaning": "吉祥物",
+        "example": "The cute penguin mascot welcomes passengers at the entrance.",
+        "example_zh": "可愛的企鵝吉祥物在入口處迎接乘客。"
+      },
+      {
+        "word": "relocation",
+        "pos": "n.",
+        "meaning": "搬遷、重新安置",
+        "example": "The company announced its relocation to a new office building.",
+        "example_zh": "公司宣布搬遷至新的辦公大樓。"
+      },
+      {
+        "word": "familiar",
+        "pos": "adj.",
+        "meaning": "熟悉的",
+        "example": "She walked down the familiar street in her hometown.",
+        "example_zh": "她走在故鄉熟悉的街道上。"
       }
     ]
   },
   "ja": {
     "level": "JLPT N3",
-    "source_note": "KBS World 日文文化",
-    "title": "韓国を訪れる外国人観光客が初めて年間2000万人を突破",
-    "zh_title": "訪韓外國旅客突破兩千萬：仁川機場熱鬧迎賓",
-    "content": "<ruby>韓国<rt>かんこく</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れる<ruby>外国人<rt>がいこくじん</rt></ruby><ruby>観光客<rt>かんこうきゃく</rt></ruby>が、はじめて<ruby>年間<rt>ねんかん</rt></ruby>2000<ruby>万人<rt>万にん</rt></ruby>を<ruby>突破<rt>とっぱ</rt></ruby>しました。これを<ruby>祝<rt>いわ</rt></ruby>うため、<ruby>仁川<rt>いんせん</rt></ruby><ruby>空港<rt>くうこう</rt></ruby>では<ruby>盛大<rt>せいだい</rt></ruby>な<ruby>記念<rt>きねん</rt></ruby><ruby>行事<rt>ぎょうじ</rt></ruby>が<ruby>開<rt>ひら</rt></ruby>かれ、<ruby>現地<rt>げんち</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きな<ruby>活気<rt>かっき</rt></ruby>に<ruby>包<rt>つつ</rt></ruby>まれました。\n\n<ruby>会場<rt>かいじょう</rt></ruby>では、<ruby>政府<rt>せいふ</rt></ruby>の<ruby>関係者<rt>かんけいしゃ</rt></ruby>がフランスから<ruby>来<rt>き</rt></ruby>た<ruby>観光客<rt>かんこうきゃく</rt></ruby>に<ruby>花束<rt>はなたば</rt></ruby>を<ruby>贈<rt>おく</rt></ruby>り、<ruby>温<rt>あたた</rt></ruby>かく<ruby>出迎<rt>でむか</rt></ruby>えました。<ruby>地元<rt>じもと</rt></ruby>の<ruby>音楽<rt>おんがく</rt></ruby>バンドによる<ruby>祝賀<rt>しゅくが</rt></ruby><ruby>公演<rt>こうえん</rt></ruby>も<ruby>行<rt>おこな</rt></ruby>われ、<ruby>集<rt>あつ</rt></ruby>まった<ruby>人々<rt>ひとびと</rt></ruby>はみんなで<ruby>大勢<rt>おおぜい</rt></ruby>の<ruby>成功<rt>せいこう</rt></ruby>を<ruby>喜<rt>よろこ</rt></ruby>びました。",
-    "audio_text": "韓国を訪れる外国人観光客が、はじめて年間2000万人を突破しました。これを祝うため、仁川空港では盛大な記念行事が開かれ、現地は大きな活気に包まれました。会場では、政府の関係者がフランスから来た観光客に花束を贈り、温かく出迎えました。地元の音楽バンドによる祝賀公演も行われ、集まった人々はみんなで大勢の成功を喜びました。",
-    "translation": "造訪南韓國的外國觀光客首次突破每年兩千萬人次。為了慶祝這一里程碑，仁川機場舉行了盛大的紀念活動，現場充滿了熱鬧的氣氛。在會場上，政府相關人員向來自法國的觀光客獻上花束，給予溫暖的歡迎。當地音樂樂團也進行了慶祝演出，聚集的人們一同分享了這項成就的喜悅。",
+    "source_note": "KBS World 日文今日新聞",
+    "title": "韓国から<ruby>日本<rt>にほん</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れる<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えている",
+    "summary": "韓国から日本への訪日観光客の動向",
+    "content": "<ruby>十二月<rt>じゅうにがつ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>り、<ruby>寒<rt>さむ</rt></ruby>さが<ruby>厳<rt>きび</rt></ruby>しくなるなか、<ruby>日本<rt>にほん</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れる<ruby>韓国人<rt>かんこくじん</rt></ruby>の<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えています。<ruby>最近<rt>さいきん</rt></ruby>、<ruby>海外<rt>かいがい</rt></ruby>で<ruby>処方<rt>しょほう</rt></ruby>された<ruby>医薬品<rt>いやくひん</rt></ruby>を<ruby>自分<rt>じぶん</rt></ruby>の<ruby>治療<rt>ちりょう</rt></ruby>の<ruby>目的<rt>もくてき</rt></ruby>で<ruby>国内<rt>こくない</rt></ruby>へ<ruby>持<rt>も</rt></ruby>ち<ruby>込<rt>こ</rt></ruby>むことが<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>条件<rt>じょうけん</rt></ruby>で<ruby>認<rt>みと</rt></ruby>められるようになりました。<br><br>この<ruby>制度<rt>せいど</rt></ruby>の<ruby>変化<rt>へんか</rt></ruby>を<ruby>受<rt>う</rt></ruby>けて、インターネット<ruby>上<rt>じょう</rt></ruby>では<ruby>日本<rt>にほん</rt></ruby>の<ruby>医療機関<rt>いりょうきかん</rt></ruby>で<ruby>肥満<rt>ひまん</rt></ruby><ruby>治療薬<rt>ちりょうやく</rt></ruby>の<ruby>処方<rt>しょほう</rt></ruby>を<ruby>受<rt>う</rt></ruby>けた<ruby>体験談<rt>たいけんだん</rt></ruby>や<ruby>価格<rt>かかく</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>次々<rt>つぎつぎ</rt></ruby>に<ruby>投稿<rt>とうこう</rt></ruby>されています。<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>観光<rt>かんこう</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しみながら、<ruby>医療<rt>いりょう</rt></ruby>サービスを<ruby>利用<rt>りよう</rt></ruby>する<ruby>新<rt>しん</rt></ruby>しいスタイルが<ruby>注目<rt>ちゅうもく</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めています。",
+    "audio_text": "十二月に入り、寒さが厳しくなるなか、日本を訪れる韓国人の観光客が増えています。最近、海外で処方された医薬品を自分の治療の目的で国内へ持ち込むことが一部の条件で認められるようになりました。この制度の変化を受けて、インターネット上では日本の医療機関で肥満治療薬の処方を受けた体験談や価格の情報が次々に投稿されています。冬の観光を楽しみながら、医療サービスを利用する新しいスタイルが注目を集めています。",
+    "translation": "進入12月，隨著寒意漸濃，造訪日本的南韓觀光客正逐漸增加。最近，在一定條件下，個人被允許將海外處方之醫藥品帶回國內作為治療使用。受到這項制度變化的影響，網路上接連出現了在日本醫療機構接受肥滿治療藥物處方的體驗談以及價格資訊。在享受冬季觀光的同時，利用醫療服務的新形態正受到各界矚目。",
     "vocab": [
       {
         "word": "訪れる（おとずれる）",
         "pos": "動詞",
         "meaning": "造訪、訪問",
-        "example": "多くの観光客がその美しい町を訪れる。",
-        "example_zh": "許多觀光客造訪那個美麗的小鎮。"
+        "example": "多くの観光客がその古い寺を訪れます。",
+        "example_zh": "許多觀光客造訪那座古老的寺廟。"
       },
       {
-        "word": "突破（とっぱ）",
-        "pos": "名詞・動詞",
-        "meaning": "突破",
-        "example": "今年の売上は目標を突破した。",
-        "example_zh": "今年的銷售額突破了目標。"
-      },
-      {
-        "word": "花束（はなたば）",
+        "word": "処方（しょほう）",
         "pos": "名詞",
-        "meaning": "花束",
-        "example": "彼女は卒業式で美しい花束をもらった。",
-        "example_zh": "她在畢業典禮上收到了美麗的花束。"
+        "meaning": "處方",
+        "example": "医者に薬を処方してもらった。",
+        "example_zh": "請醫生幫我開了藥的處方。"
       },
       {
-        "word": "出迎える（でむかえる）",
-        "pos": "動詞",
-        "meaning": "迎接、迎接",
-        "example": "駅まで友だちを出迎えに行った。",
-        "example_zh": "我到車站去迎接朋友。"
+        "word": "体験談（たいけんだん）",
+        "pos": "名詞",
+        "meaning": "體驗談、親身經歷的分享",
+        "example": "留学の体験談をブログに書きました。",
+        "example_zh": "我在部落格上寫了留學的體驗談。"
+      },
+      {
+        "word": "注目（ちゅうもく）",
+        "pos": "名詞",
+        "meaning": "注目、關注",
+        "example": "その新しい技術は世界中の注目を集めている。",
+        "example_zh": "那項新技術正吸引全世界的目光。"
       }
-    ]
+    ],
+    "zh_title": "進入12月，隨著寒意漸濃，造訪日本的南韓觀光客正逐漸增加"
   },
   "vi": {
     "level": "CEFR B1",
-    "source_note": "Người Việt",
-    "title": "Nhiều người Mỹ sử dụng ứng dụng di động để tiết kiệm tiền đi chợ",
-    "zh_title": "美國民眾善用手機應用程式節省日常雜貨開銷",
-    "content": "Giữa lúc giá cả thực phẩm ngày càng tăng cao, nhiều gia đình tại Mỹ đang tìm kiếm những phương pháp thông minh để quản lý chi tiêu hằng ngày. Thay vì mua sắm theo thói quen cũ, họ bắt đầu cài đặt các ứng dụng di động chuyên dụng để so sánh giá cả và tìm kiếm các chương trình giảm giá tại siêu thị. Những công cụ kỹ thuật số này giúp người tiêu dùng dễ dàng lập danh sách mua sắm và theo dõi ngân sách một cách hiệu quả. Nhờ sự hỗ trợ từ công nghệ, các bà nội trợ có thể tiết kiệm được một khoản tiền đáng kể mỗi tháng, giảm bớt áp lực tài chính trong cuộc sống hiện đại.",
-    "audio_text": "Giữa lúc giá cả thực phẩm ngày càng tăng cao, nhiều gia đình tại Mỹ đang tìm kiếm những phương pháp thông minh để quản lý chi tiêu hằng ngày. Thay vì mua sắm theo thói quen cũ, họ bắt đầu cài đặt các ứng dụng di động chuyên dụng để so sánh giá cả và tìm kiếm các chương trình giảm giá tại siêu thị. Những công cụ kỹ thuật số này giúp người tiêu dùng dễ dàng lập danh sách mua sắm và theo dõi ngân sách một cách hiệu quả. Nhờ sự hỗ trợ từ công nghệ, các bà nội trợ có thể tiết kiệm được một khoản tiền đáng kể mỗi tháng, giảm bớt áp lực tài chính trong cuộc sống hiện đại.",
-    "translation": "在食品價格不斷上漲之際，許多美國家庭正在尋找聰明的方法來管理日常開支。他們不再依循舊習慣購物，而是開始安裝專門的手機應用程式來比價，並尋找超市裡的折扣優惠。這些數位工具幫助消費者輕鬆列出購物清單並有效追蹤預算。在科技的協助下，家庭主婦每個月可以省下一筆可觀的金額，減輕了現代生活中的財務壓力。",
+    "source_note": "Tuổi Trẻ",
+    "title": "Thành phố Hồ Chí Minh đầu tư cải tạo cảnh quan cửa ngõ sân bay",
+    "zh_title": "胡志明市投資改造機場門戶景觀",
+    "content": "Vào những ngày đầu tháng mười hai, thành phố Hồ Chí Minh bắt đầu triển khai kế hoạch lớn nhằm nâng cấp khu vực xung quanh sân bay quốc tế Tân Sơn Nhất. Chính quyền thành phố quyết định đầu tư hàng trăm tỉ đồng để cải tạo không gian công cộng, trồng thêm cây xanh và làm sạch các tuyến đường chính dẫn vào nhà ga. Dự án này không chỉ giúp giảm bớt tình trạng ùn tắc giao thông mà còn mang lại diện mạo mới mẻ, sạch đẹp hơn cho du khách khi vừa đặt chân đến thành phố. Người dân địa phương rất hào hứng chờ đợi sự thay đổi này, hy vọng khu vực cửa ngõ sẽ trở nên thông thoáng và hiện đại hơn trong dịp lễ hội cuối năm.",
+    "audio_text": "Vào những ngày đầu tháng mười hai, thành phố Hồ Chí Minh bắt đầu triển khai kế hoạch lớn nhằm nâng cấp khu vực xung quanh sân bay quốc tế Tân Sơn Nhất. Chính quyền thành phố quyết định đầu tư hàng trăm tỉ đồng để cải tạo không gian công cộng, trồng thêm cây xanh và làm sạch các tuyến đường chính dẫn vào nhà ga. Dự án này không chỉ giúp giảm bớt tình trạng ùn tắc giao thông mà còn mang lại diện mạo mới mẻ, sạch đẹp hơn cho du khách khi vừa đặt chân đến thành phố. Người dân địa phương rất hào hứng chờ đợi sự thay đổi này, hy vọng khu vực cửa ngõ sẽ trở nên thông thoáng và hiện đại hơn trong dịp lễ hội cuối năm.",
+    "translation": "進入12月初的日子裡，胡志明市開始推動一項旨在升級新山一國際機場周邊區域的大型計畫。市政府決定投資數千億越南盾來改造公共空間、種植更多綠樹並清理通往航廈的主要幹道。\n\n這項計畫不僅有助於減少交通擁堵狀況，還為剛踏入這座城市的遊客帶來了全新、更乾淨美麗的面貌。當地居民非常興奮地期待這項轉變，希望在年終節慶期間，門戶區域能夠變得更加通暢與現代化。",
     "vocab": [
       {
-        "word": "thực phẩm",
-        "pos": "n.",
-        "meaning": "食品、食物",
-        "example": "Gia đình tôi luôn mua thực phẩm tươi sống ở chợ địa phương.",
-        "example_zh": "我的家人總是在當地市場買新鮮食品。"
-      },
-      {
-        "word": "so sánh",
+        "word": "triển khai",
         "pos": "v.",
-        "meaning": "比較",
-        "example": "Bạn nên so sánh giá cả trước khi quyết định mua món đồ này.",
-        "example_zh": "你應該在決定買這件物品之前先比價。"
+        "meaning": "展開、推動、實施",
+        "example": "Công ty đang triển khai một dự án mới.",
+        "example_zh": "公司正在推動一項新專案。"
       },
       {
-        "word": "người tiêu dùng",
-        "pos": "n.",
-        "meaning": "消費者",
-        "example": "Quyền lợi của người tiêu dùng luôn được đặt lên hàng đầu.",
-        "example_zh": "消費者的權益總是放在第一位。"
+        "word": "cải tạo",
+        "pos": "v.",
+        "meaning": "改造、改善",
+        "example": "Họ muốn cải tạo ngôi nhà cũ của gia đình.",
+        "example_zh": "他們想要改造家族的老房子。"
       },
       {
-        "word": "áp lực",
+        "word": "ùn tắc",
+        "pos": "n. / adj.",
+        "meaning": "堵塞、壅塞",
+        "example": "Tình trạng ùn tắc giao thông thường xảy ra vào giờ cao điểm.",
+        "example_zh": "交通堵塞狀況通常發生在尖峰時刻。"
+      },
+      {
+        "word": "diện mạo",
         "pos": "n.",
-        "meaning": "壓力",
-        "example": "Cô ấy phải chịu nhiều áp lực trong công việc hàng ngày.",
-        "example_zh": "她在日常工作中承受了許多壓力。"
+        "meaning": "面貌、外貌",
+        "example": "Thành phố đang thay đổi diện mạo từng ngày.",
+        "example_zh": "這座城市的面貌每天都在改變。"
       }
     ]
   },
-  "article_id": "2026-11-30",
+  "article_id": "2026-12-01",
   "is_test": false
 }
