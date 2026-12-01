@@ -1,124 +1,124 @@
 {
-  "date": "2026-12-01",
-  "angle": "節慶習俗、季節更迭與地方風情",
+  "date": "2026-12-02",
+  "angle": "當日真實新聞與生活影響",
   "en": {
     "level": "GEPT Intermediate",
-    "source_note": "SoraNews24 / Tokyo Weekender",
-    "title": "Tokyo Prepares to Say Goodbye to the Iconic Suica Penguin Statue",
-    "zh_title": "東京準備向標誌性的西瓜卡企鵝雕像告別",
-    "content": "As December begins, commuters in Tokyo are noticing a bittersweet shift at local train stations. The beloved Suica Penguin statue, which has greeted millions of busy travelers near the gates for years, is preparing for its official removal. JR East announced that the famous mascot is graduating from its post, marking the end of an era for daily commuters who relied on the prepaid card for their morning rides.\n\nFans and daily passengers have been stopping by the bronze figure to take final photos before the relocation. While the exact details of its future home remain unconfirmed, the departure reminds locals how quickly familiar urban landscapes can change. For many residents, the penguin was more than just a transit symbol; it was a friendly face amid the fast pace of city life.",
-    "audio_text": "As December begins, commuters in Tokyo are noticing a bittersweet shift at local train stations. The beloved Suica Penguin statue, which has greeted millions of busy travelers near the gates for years, is preparing for its official removal. JR East announced that the famous mascot is graduating from its post, marking the end of an era for daily commuters who relied on the prepaid card for their morning rides. Fans and daily passengers have been stopping by the bronze figure to take final photos before the relocation. While the exact details of its future home remain unconfirmed, the departure reminds locals how quickly familiar urban landscapes can change. For many residents, the penguin was more than just a transit symbol; it was a friendly face amid the fast pace of city life.",
-    "translation": "隨著12月的開始，東京的通勤族注意到當地車站出現了令人百感交集的轉變。這座深受喜愛、多年來在閘門附近迎接無數忙碌旅客的Suica企鵝雕像，正準備進行官方的移除作業。東日本旅客鐵路公司宣布，這隻著名的吉祥物將從它的崗位上「畢業」，這標誌著依靠該預付卡進行早晨通勤的時代畫下了句點。粉絲和日常乘客紛紛在搬遷前駐足於這座青銅雕像旁拍攝最後的照片。雖然其未來去向的確切細節尚未證實，但這次的離開提醒了當地人熟悉的都市景觀變化得有多快。對許多居民而言，這隻企鵝不只是一個交通象徵，更是快節奏城市生活中的一張友善面孔。",
+    "source_note": "SoraNews24",
+    "title": "Hello Kitty Bids Farewell to the Doctor Yellow Shinkansen with a New Seiko Watch",
+    "zh_title": "Hello Kitty 聯名 Seiko 手錶，告別傳奇黃色新幹線",
+    "content": "Japan's famous Doctor Yellow Shinkansen, known as the happy yellow train that checks track conditions, will soon disappear forever. To keep its memory alive, a special collaboration featuring Hello Kitty and Seiko has been announced for train fans across the country.\n\nThe new timepiece combines the iconic yellow color of the Shinkansen with classic watch design. For everyday commuters and railway enthusiasts, wearing this watch is a meaningful way to remember a beloved train that has safely guided passengers and maintained tracks for decades.",
+    "audio_text": "Japan's famous Doctor Yellow Shinkansen, known as the happy yellow train that checks track conditions, will soon disappear forever. To keep its memory alive, a special collaboration featuring Hello Kitty and Seiko has been announced for train fans across the country. The new timepiece combines the iconic yellow color of the Shinkansen with classic watch design. For everyday commuters and railway enthusiasts, wearing this watch is a meaningful way to remember a beloved train that has safely guided passengers and maintained tracks for decades.",
+    "translation": "日本著名的「黃醫生」新幹線是一列負責檢查軌道狀況的幸福黃色列車，不久後將永遠走入歷史。為了讓這段記憶長存，官方特別宣佈推出結合 Hello Kitty 與 Seiko 的聯名手錶，獻給全國的鐵道迷。這款全新時計完美結合了新幹線標誌性的黃色與經典手錶設計。對日常通勤族與鐵道愛好者來說，佩戴這款手錶是紀念這列多年來默默守護乘客安全並維護軌道的備受喜愛列車的一種深具意義的方式。",
     "vocab": [
+      {
+        "word": "collaboration",
+        "pos": "n.",
+        "meaning": "合作、聯名",
+        "example": "The special collaboration between the two brands was a huge success.",
+        "example_zh": "這兩個品牌的特別聯名獲得了巨大的成功。"
+      },
+      {
+        "word": "iconic",
+        "pos": "adj.",
+        "meaning": "具代表性的、經典的",
+        "example": "The yellow train is an iconic symbol of Japan's railway system.",
+        "example_zh": "黃色列車是日本鐵路系統的代表性象徵。"
+      },
       {
         "word": "commuter",
         "pos": "n.",
         "meaning": "通勤族",
-        "example": "Thousands of commuters pass through this station every morning.",
-        "example_zh": "每天早晨有數千名通勤族通過這個車站。"
+        "example": "Thousands of commuters use the bullet train every morning.",
+        "example_zh": "每天早晨有數千名通勤族搭乘高鐵。"
       },
       {
-        "word": "mascot",
+        "word": "enthusiast",
         "pos": "n.",
-        "meaning": "吉祥物",
-        "example": "The cute penguin mascot welcomes passengers at the entrance.",
-        "example_zh": "可愛的企鵝吉祥物在入口處迎接乘客。"
-      },
-      {
-        "word": "relocation",
-        "pos": "n.",
-        "meaning": "搬遷、重新安置",
-        "example": "The company announced its relocation to a new office building.",
-        "example_zh": "公司宣布搬遷至新的辦公大樓。"
-      },
-      {
-        "word": "familiar",
-        "pos": "adj.",
-        "meaning": "熟悉的",
-        "example": "She walked down the familiar street in her hometown.",
-        "example_zh": "她走在故鄉熟悉的街道上。"
+        "meaning": "愛好者、熱衷者",
+        "example": "Railway enthusiasts gathered at the station to take photos.",
+        "example_zh": "鐵道愛好者們聚集在車站拍照。"
       }
     ]
   },
   "ja": {
     "level": "JLPT N3",
     "source_note": "KBS World 日文今日新聞",
-    "title": "韓国から<ruby>日本<rt>にほん</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れる<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えている",
-    "summary": "韓国から日本への訪日観光客の動向",
-    "content": "<ruby>十二月<rt>じゅうにがつ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>り、<ruby>寒<rt>さむ</rt></ruby>さが<ruby>厳<rt>きび</rt></ruby>しくなるなか、<ruby>日本<rt>にほん</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れる<ruby>韓国人<rt>かんこくじん</rt></ruby>の<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えています。<ruby>最近<rt>さいきん</rt></ruby>、<ruby>海外<rt>かいがい</rt></ruby>で<ruby>処方<rt>しょほう</rt></ruby>された<ruby>医薬品<rt>いやくひん</rt></ruby>を<ruby>自分<rt>じぶん</rt></ruby>の<ruby>治療<rt>ちりょう</rt></ruby>の<ruby>目的<rt>もくてき</rt></ruby>で<ruby>国内<rt>こくない</rt></ruby>へ<ruby>持<rt>も</rt></ruby>ち<ruby>込<rt>こ</rt></ruby>むことが<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>条件<rt>じょうけん</rt></ruby>で<ruby>認<rt>みと</rt></ruby>められるようになりました。<br><br>この<ruby>制度<rt>せいど</rt></ruby>の<ruby>変化<rt>へんか</rt></ruby>を<ruby>受<rt>う</rt></ruby>けて、インターネット<ruby>上<rt>じょう</rt></ruby>では<ruby>日本<rt>にほん</rt></ruby>の<ruby>医療機関<rt>いりょうきかん</rt></ruby>で<ruby>肥満<rt>ひまん</rt></ruby><ruby>治療薬<rt>ちりょうやく</rt></ruby>の<ruby>処方<rt>しょほう</rt></ruby>を<ruby>受<rt>う</rt></ruby>けた<ruby>体験談<rt>たいけんだん</rt></ruby>や<ruby>価格<rt>かかく</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>次々<rt>つぎつぎ</rt></ruby>に<ruby>投稿<rt>とうこう</rt></ruby>されています。<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>観光<rt>かんこう</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しみながら、<ruby>医療<rt>いりょう</rt></ruby>サービスを<ruby>利用<rt>りよう</rt></ruby>する<ruby>新<rt>しん</rt></ruby>しいスタイルが<ruby>注目<rt>ちゅうもく</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めています。",
-    "audio_text": "十二月に入り、寒さが厳しくなるなか、日本を訪れる韓国人の観光客が増えています。最近、海外で処方された医薬品を自分の治療の目的で国内へ持ち込むことが一部の条件で認められるようになりました。この制度の変化を受けて、インターネット上では日本の医療機関で肥満治療薬の処方を受けた体験談や価格の情報が次々に投稿されています。冬の観光を楽しみながら、医療サービスを利用する新しいスタイルが注目を集めています。",
-    "translation": "進入12月，隨著寒意漸濃，造訪日本的南韓觀光客正逐漸增加。最近，在一定條件下，個人被允許將海外處方之醫藥品帶回國內作為治療使用。受到這項制度變化的影響，網路上接連出現了在日本醫療機構接受肥滿治療藥物處方的體驗談以及價格資訊。在享受冬季觀光的同時，利用醫療服務的新形態正受到各界矚目。",
+    "title": "韓日通貨スワップ協定が３年間延長され金融安定へ",
+    "summary": "韓日通貨スワップ協定が１００億ドル規模で３年間延長されたニュース",
+    "content": "韓国<ruby>政府<rt>せいふ</rt></ruby>と<ruby>日本<rt>にほん</rt></ruby><ruby>政府<rt>せいふ</rt></ruby>は、<ruby>金融<rt>きんゆう</rt></ruby><ruby>危機<rt>きき</rt></ruby>などの<ruby>非常<rt>ひじょう</rt></ruby><ruby>時<rt>とき</rt></ruby>に<ruby>互<rt>たが</rt></ruby>いにドルを<ruby>融通<rt>ゆうずう</rt></ruby>する<ruby>通貨<rt>つうか</rt></ruby>スワップ<ruby>協定<rt>きょうてい</rt></ruby>を<ruby>更新<rt>こうしん</rt></ruby>しました。<ruby>今回<rt>こんかい</rt></ruby>の<ruby>協定<rt>きょうてい</rt></ruby>により、およそ１<ruby>兆<rt>ちょう</rt></ruby>５０００<ruby>億円<rt>おくえん</rt></ruby><ruby>規模<rt>きぼ</rt></ruby>の<ruby>枠組<rt>わくぐ</rt></ruby>みが２０２９<ruby>年<rt>ねん</rt></ruby>の<ruby>年末<rt>ねんまつ</rt></ruby>まで<ruby>維持<rt>いじ</rt></ruby>されることになります。\n\nこの<ruby>枠組<rt>わくぐ</rt></ruby>みは、<ruby>両国<rt>りょうこく</rt></ruby>が<ruby>安定<rt>あんてい</rt></ruby>した<ruby>経済<rt>けいざい</rt></ruby><ruby>活動<rt>かつどう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けるために<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>役割<rt>やくわり</rt></ruby>を<ruby>果<rt>は</rt></ruby>たします。<ruby>一般<rt>いっぱん</rt></ruby>の<ruby>市民<rt>しみん</rt></ruby>にとっても、<ruby>国際<rt>こくさい</rt></ruby><ruby>金融<rt>きんゆう</rt></ruby><ruby>市場<rt>しじょう</rt></ruby>の<ruby>不安<rt>ふあん</rt></ruby>が<ruby>減<rt>へ</rt></ruby>ることで、<ruby>物価<rt>ぶっか</rt></ruby>や<ruby>為替<rt>かわせ</rt></ruby>の<ruby>安定<rt>あんてい</rt></ruby>につながるという<ruby>大<rt>おお</rt></ruby>きな<ruby>意味<rt>いみ</rt></ruby>を<ruby>持<rt>も</rt></ruby>っています。",
+    "audio_text": "韓国政府と日本政府は、金融危機などの非常時に互いにドルを融通する通貨スワップ協定を更新しました。今回の協定により、およそ１兆５０００億円規模の枠組みが２０２９年の年末まで維持されることになります。この枠組みは、両国が安定した経済活動を続けるために非常に重要な役割を果たします。一般の市民にとっても、国際金融市場の不安が減ることで、物価や為替の安定につながるという大きな意味を持っています。",
+    "translation": "韓國政府與日本政府已更新了貨幣互換協議，以便在發生金融危機等緊急情況時互相融通美元。根據此次協議，大約 1 兆 5000 日圓規模的架構將維持至 2029 年底。這項機制對於兩國持續進行穩定的經濟活動扮演著極為重要的角色。對一般市民而言，國際金融市場不安因素的減少，也有助於物價與匯率的穩定，具有深遠的意義。",
     "vocab": [
       {
-        "word": "訪れる（おとずれる）",
+        "word": "金融危機 (きんゆうきき)",
+        "pos": "名詞",
+        "meaning": "金融危機",
+        "example": "政府は金融危機を防ぐために新しい対策を発表した。",
+        "example_zh": "政府為了防止金融危機發表了新的對策。"
+      },
+      {
+        "word": "融通する (ゆうずうする)",
         "pos": "動詞",
-        "meaning": "造訪、訪問",
-        "example": "多くの観光客がその古い寺を訪れます。",
-        "example_zh": "許多觀光客造訪那座古老的寺廟。"
+        "meaning": "融通、調度",
+        "example": "銀行から資金を融通してもらう。",
+        "example_zh": "請銀行融通資金。"
       },
       {
-        "word": "処方（しょほう）",
-        "pos": "名詞",
-        "meaning": "處方",
-        "example": "医者に薬を処方してもらった。",
-        "example_zh": "請醫生幫我開了藥的處方。"
+        "word": "維持する (いじする)",
+        "pos": "動詞",
+        "meaning": "維持",
+        "example": "健康を維持するために毎日運動している。",
+        "example_zh": "為了維持健康，我每天運動。"
       },
       {
-        "word": "体験談（たいけんだん）",
+        "word": "為替 (かわせ)",
         "pos": "名詞",
-        "meaning": "體驗談、親身經歷的分享",
-        "example": "留学の体験談をブログに書きました。",
-        "example_zh": "我在部落格上寫了留學的體驗談。"
-      },
-      {
-        "word": "注目（ちゅうもく）",
-        "pos": "名詞",
-        "meaning": "注目、關注",
-        "example": "その新しい技術は世界中の注目を集めている。",
-        "example_zh": "那項新技術正吸引全世界的目光。"
+        "meaning": "匯率、外匯",
+        "example": "最近は外国為替の変動が激しい。",
+        "example_zh": "最近外匯市場波動劇烈。"
       }
     ],
-    "zh_title": "進入12月，隨著寒意漸濃，造訪日本的南韓觀光客正逐漸增加"
+    "zh_title": "韓國政府與日本政府已更新了貨幣互換協議，以便在發生金融危機等緊急情況時…"
   },
   "vi": {
     "level": "CEFR B1",
     "source_note": "Tuổi Trẻ",
-    "title": "Thành phố Hồ Chí Minh đầu tư cải tạo cảnh quan cửa ngõ sân bay",
-    "zh_title": "胡志明市投資改造機場門戶景觀",
-    "content": "Vào những ngày đầu tháng mười hai, thành phố Hồ Chí Minh bắt đầu triển khai kế hoạch lớn nhằm nâng cấp khu vực xung quanh sân bay quốc tế Tân Sơn Nhất. Chính quyền thành phố quyết định đầu tư hàng trăm tỉ đồng để cải tạo không gian công cộng, trồng thêm cây xanh và làm sạch các tuyến đường chính dẫn vào nhà ga. Dự án này không chỉ giúp giảm bớt tình trạng ùn tắc giao thông mà còn mang lại diện mạo mới mẻ, sạch đẹp hơn cho du khách khi vừa đặt chân đến thành phố. Người dân địa phương rất hào hứng chờ đợi sự thay đổi này, hy vọng khu vực cửa ngõ sẽ trở nên thông thoáng và hiện đại hơn trong dịp lễ hội cuối năm.",
-    "audio_text": "Vào những ngày đầu tháng mười hai, thành phố Hồ Chí Minh bắt đầu triển khai kế hoạch lớn nhằm nâng cấp khu vực xung quanh sân bay quốc tế Tân Sơn Nhất. Chính quyền thành phố quyết định đầu tư hàng trăm tỉ đồng để cải tạo không gian công cộng, trồng thêm cây xanh và làm sạch các tuyến đường chính dẫn vào nhà ga. Dự án này không chỉ giúp giảm bớt tình trạng ùn tắc giao thông mà còn mang lại diện mạo mới mẻ, sạch đẹp hơn cho du khách khi vừa đặt chân đến thành phố. Người dân địa phương rất hào hứng chờ đợi sự thay đổi này, hy vọng khu vực cửa ngõ sẽ trở nên thông thoáng và hiện đại hơn trong dịp lễ hội cuối năm.",
-    "translation": "進入12月初的日子裡，胡志明市開始推動一項旨在升級新山一國際機場周邊區域的大型計畫。市政府決定投資數千億越南盾來改造公共空間、種植更多綠樹並清理通往航廈的主要幹道。\n\n這項計畫不僅有助於減少交通擁堵狀況，還為剛踏入這座城市的遊客帶來了全新、更乾淨美麗的面貌。當地居民非常興奮地期待這項轉變，希望在年終節慶期間，門戶區域能夠變得更加通暢與現代化。",
+    "title": "Đại hội Thể thao toàn quốc 2026: Đoàn TP.HCM tiến gần mốc 150 huy chương vàng",
+    "zh_title": "2026年全國運動會：胡志明市代表團金牌數逼近150面大關",
+    "content": "Tính đến tối ngày 1 tháng 12, đoàn thể thao Thành phố Hồ Chí Minh đã vượt mốc 400 tổng số huy chương tại Đại hội Thể thao toàn quốc 2026. Với 144 huy chương vàng, đội chủ nhà hiện đang dẫn đầu và chỉ còn thiếu 6 chiếc huy chương vàng nữa để chạm mốc 150. Sự kiện thể thao lớn này thu hút sự quan tâm đông đảo của người dân địa phương và những người yêu mến thể thao. Không khí sôi nổi tại các nhà thi đấu đã tạo ra nguồn năng lượng tích cực cho cộng đồng, đồng thời truyền cảm hứng tập luyện thể dục thể thao cho thế hệ trẻ trong thành phố.",
+    "audio_text": "Tính đến tối ngày 1 tháng 12, đoàn thể thao Thành phố Hồ Chí Minh đã vượt mốc 400 tổng số huy chương tại Đại hội Thể thao toàn quốc 2026. Với 144 huy chương vàng, đội chủ nhà hiện đang dẫn đầu và chỉ còn thiếu 6 chiếc huy chương vàng nữa để chạm mốc 150. Sự kiện thể thao lớn này thu hút sự quan tâm đông đảo của người dân địa phương và những người yêu mến thể thao. Không khí sôi nổi tại các nhà thi đấu đã tạo ra nguồn năng lượng tích cực cho cộng đồng, đồng thời truyền cảm hứng tập luyện thể dục thể thao cho thế hệ trẻ trong thành phố.",
+    "translation": "截至 12 月 1 日晚間，胡志明市體育代表團在 2026 年全國運動會上的總獎牌數已突破 400 面大關。憑藉 144 面金牌，主場隊伍目前領先群雄，距離達成 150 面金牌的里程碑僅差 6 面。這場大型體育賽事吸引了當地居民與體育愛好者的廣泛關注。比賽場館內熱鬧的氣氛為社區注入了積極的能量，同時也激發了城市中年輕一代參與體育鍛鍊的熱情。",
     "vocab": [
       {
-        "word": "triển khai",
-        "pos": "v.",
-        "meaning": "展開、推動、實施",
-        "example": "Công ty đang triển khai một dự án mới.",
-        "example_zh": "公司正在推動一項新專案。"
-      },
-      {
-        "word": "cải tạo",
-        "pos": "v.",
-        "meaning": "改造、改善",
-        "example": "Họ muốn cải tạo ngôi nhà cũ của gia đình.",
-        "example_zh": "他們想要改造家族的老房子。"
-      },
-      {
-        "word": "ùn tắc",
-        "pos": "n. / adj.",
-        "meaning": "堵塞、壅塞",
-        "example": "Tình trạng ùn tắc giao thông thường xảy ra vào giờ cao điểm.",
-        "example_zh": "交通堵塞狀況通常發生在尖峰時刻。"
-      },
-      {
-        "word": "diện mạo",
+        "word": "huy chương vàng",
         "pos": "n.",
-        "meaning": "面貌、外貌",
-        "example": "Thành phố đang thay đổi diện mạo từng ngày.",
-        "example_zh": "這座城市的面貌每天都在改變。"
+        "meaning": "金牌",
+        "example": "Vận động viên trẻ đã giành được huy chương vàng sau trận đấu căng thẳng.",
+        "example_zh": "年輕運動員在緊張的比賽後贏得了金牌。"
+      },
+      {
+        "word": "chủ nhà",
+        "pos": "n.",
+        "meaning": "主辦方、主場",
+        "example": "Đội chủ nhà nhận được sự cổ vũ nhiệt tình từ khán giả.",
+        "example_zh": "主場隊伍受到了觀眾們的熱情歡呼。"
+      },
+      {
+        "word": "sôi nổi",
+        "pos": "adj.",
+        "meaning": "熱鬧的、熱烈的",
+        "example": "Không khí buổi lễ rất sôi nổi và vui vẻ.",
+        "example_zh": "典禮的氣氛非常熱鬧且歡樂。"
+      },
+      {
+        "word": "truyền cảm hứng",
+        "pos": "phr.",
+        "meaning": "賦予靈感、啟發人心",
+        "example": "Câu chuyện thành công của anh ấy đã truyền cảm hứng cho nhiều bạn trẻ.",
+        "example_zh": "他的成功故事啟發了許多青年。"
       }
     ]
   },
-  "article_id": "2026-12-01",
+  "article_id": "2026-12-02",
   "is_test": false
 }
