@@ -1,54 +1,53 @@
 {
-  "date": "2026-12-03",
-  "angle": "歷史上同月同日（12月3日 / December 03）的真實事件或文化里程碑",
+  "date": "2026-12-04",
+  "angle": "貼近日常的生活文化與飲食小故事",
   "en": {
     "level": "GEPT Intermediate",
-    "source_note": "SoraNews24 - Packaging and Convenience Store Culture",
-    "title": "Unwrapping Japan's Gift-Giving Tradition in Modern Packaging Design",
-    "zh_title": "日本包裝設計中根深蒂固的贈禮文化與現代美學",
-    "content": "Japan has a rich history of packaging design that dates back hundreds of years. Long before industrial materials like plastic and cardboard became common, traditional gifts were carefully wrapped in straw, bamboo, leaves, and paper.\n\nThis careful wrapping was never just about protection; it was an art form rooted deeply in a culture of gift-giving. Today, this tradition lives on in modern products, inspiring designers to create award-winning packaging that balances creativity, sustainability, and respect for natural materials in everyday life.",
-    "audio_text": "Japan has a rich history of packaging design that dates back hundreds of years. Long before industrial materials like plastic and cardboard became common, traditional gifts were carefully wrapped in straw, bamboo, leaves, and paper. This careful wrapping was never just about protection; it was an art form rooted deeply in a culture of gift-giving. Today, this tradition lives on in modern products, inspiring designers to create award-winning packaging that balances creativity, sustainability, and respect for natural materials in everyday life.",
-    "translation": "日本擁有數百年歷史的包裝設計傳統。早在塑膠和紙板等工業材料普及之前，傳統禮品就會被小心翼翼地用稻草、竹子、樹葉和紙張包裹起來。這種精心的包裝從來不只是為了保護物品；它是一種深深根植於贈禮文化中的藝術形式。如今，這種傳統仍在現代產品中延續，啟發設計人員在日常生活中創造出平衡了創造力、永續性以及對天然材料尊重的獲獎包裝。",
+    "source_note": "Spoon & Tamago",
+    "title": "Japan’s Mundane Halloween Celebrates Everyday Humor",
+    "zh_title": "日本地味萬聖節：慶祝平凡生活的幽默日常",
+    "content": "Happy Jimi Halloween to everyone who celebrates this unique annual event. Unlike traditional Halloween celebrations with spooky ghosts and scary monsters, Japan's Mundane Halloween focuses on ordinary, everyday situations that often require a detailed explanation.\n\nParticipants dress up as very specific, highly relatable characters from daily life. You might see someone posing as a person who just missed the last train by ten seconds, or a customer trying to decide whether to buy a discounted bento box at a supermarket. These clever and humorous costumes bring a warm smile to people because they celebrate the small, funny moments we all share.",
+    "audio_text": "Happy Jimi Halloween to everyone who celebrates this unique annual event. Unlike traditional Halloween celebrations with spooky ghosts and scary monsters, Japan's Mundane Halloween focuses on ordinary, everyday situations that often require a detailed explanation. Participants dress up as very specific, highly relatable characters from daily life. You might see someone posing as a person who just missed the last train by ten seconds, or a customer trying to decide whether to buy a discounted bento box at a supermarket. These clever and humorous costumes bring a warm smile to people because they celebrate the small, funny moments we all share.",
+    "translation": "祝所有慶祝這個獨特年度活動的人地味萬聖節快樂。不同於有著詭異鬼怪與可怕怪物的傳統萬聖節慶祝活動，日本的地味萬聖節聚焦於那些通常需要詳細解釋的平凡日常情境。\n\n參與者打扮成來自日常生活中非常具體、高度引起共鳴的角色。你可能會看到有人扮成剛好錯過末班車十秒鐘的旅客，或是正猶豫是否要在超級市場買一個特價便當的顧客。這些巧妙又幽默的裝扮為人們帶來了溫暖的微笑，因為它們慶祝了我們所有人共同擁有的那些微小而有趣的時刻。",
     "vocab": [
       {
-        "word": "packaging",
-        "pos": "n.",
-        "meaning": "包裝",
-        "example": "The company won an award for its eco-friendly packaging.",
-        "example_zh": "該公司因其環保包裝而獲獎。"
-      },
-      {
-        "word": "industrial",
-        "pos": "adj.",
-        "meaning": "工業的",
-        "example": "Industrial materials are often replaced by sustainable alternatives today.",
-        "example_zh": "工業材料如今經常被永續的替代品所取代。"
-      },
-      {
-        "word": "root",
+        "word": "celebrate",
         "pos": "v.",
-        "meaning": "根植於、起源於",
-        "example": "This custom is deeply rooted in local history.",
-        "example_zh": "這個習俗深深根植於當地歷史中。"
+        "meaning": "慶祝",
+        "example": "People gather in the street to celebrate the autumn festival.",
+        "example_zh": "人們聚集在街上慶祝秋季節慶。"
       },
       {
-        "word": "sustainability",
+        "word": "situation",
         "pos": "n.",
-        "meaning": "永續性",
-        "example": "Environmental sustainability is a key focus for modern designers.",
-        "example_zh": "環境永續性是現代設計師的核心關注重點。"
+        "meaning": "情況、處境",
+        "example": "We need to find a quick solution to this difficult situation.",
+        "example_zh": "我們需要為這個困境找到一個快速的解決辦法。"
+      },
+      {
+        "word": "relatable",
+        "pos": "adj.",
+        "meaning": "能引起共鳴的、有同感的",
+        "example": "The movie is popular because its characters are very relatable.",
+        "example_zh": "這部電影很受歡迎，因為裡面的角色非常能引起共鳴。"
+      },
+      {
+        "word": "humorous",
+        "pos": "adj.",
+        "meaning": "幽默的、滑稽的",
+        "example": "He told a humorous story that made everyone laugh out loud.",
+        "example_zh": "他講了一個幽默的故事，讓大家都大聲笑出來。"
       }
     ]
   },
   "ja": {
     "level": "JLPT N3",
-    "source_note": "KBS World 日文文化 - 韓紙無形文化遺產",
-    "title": "韓国の伝統的な紙「韓紙」がユネスコ無形文化遺産に登録",
-    "zh_title": "南韓傳統紙張「韓紙」正式登錄為聯合國教科文組織無形文化遺產",
-    "zh_title_extra": "南韓傳統紙張「韓紙」正式登錄為聯合國教科文組織無形文化遺產",
-    "content": "韓国の伝統的な紙である<ruby>韓紙<rt>はんじ</rt></ruby>の<ruby>製作<rt>せいさく</rt></ruby><ruby>技術<rt>ぎじゅつ</rt></ruby>や、それにまつわる<ruby>生活<rt>せいかつ</rt></ruby><ruby>文化<rt>ぶんか</rt></ruby>がユネスコの<ruby>無形<rt>むけい</rt></ruby><ruby>文化<rt>ぶんか</rt></ruby><ruby>遺産<rt>いさん</rt></ruby>に<ruby>登録<rt>とうろく</rt></ruby>されました。<ruby>会議<rt>かいぎ</rt></ruby>では、<ruby>伝統<rt>でんとう</rt></ruby>の<ruby>知識<rt>ちしき</rt></ruby>と<ruby>文化的<rt>ぶんかてき</rt></ruby><ruby>実践<rt>じっせん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>く<ruby>評価<rt>ひょうか</rt></ruby>されました。\n\n<ruby>韓紙<rt>はんじ</rt></ruby>は、コウゾの<ruby>樹皮<rt>じゅひ</rt></ruby>の<ruby>繊維<rt>せんい</rt></ruby>を<ruby>主<rt>おも</rt></ruby>な<ruby>原料<rt>げんりょう</rt></ruby>としています。<ruby>昔<rt>むかし</rt></ruby>から<ruby>文字<rt>もじ</rt></ruby>を<ruby>書<rt>か</rt></ruby>くだけでなく、<ruby>壁紙<rt>かべがみ</rt></ruby>や<ruby>様々<rt>さまざま</rt></ruby>な<ruby>工芸品<rt>こうげいひん</rt></ruby>の<ruby>材料<rt>ざいりょう</rt></ruby>としても<ruby>使<rt>つか</rt></ruby>われ、<ruby>人<rt>ひと</rt></ruby>々の<ruby>暮<rt>く</rt></ruby>らしに<ruby>深<rt>ふか</rt></ruby>く<ruby>根付<rt>ねづ</rt></ruby>いています。",
-    "audio_text": "韓国の伝統的な紙である韓紙の製作技術や、それにまつわる生活文化がユネスコの無形文化遺産に登録されました。会議では、伝統の知識と文化的実践が高く評価されました。韓紙は、コウゾの樹皮の繊維を主な原料としています。昔から文字を書くだけでなく、壁紙や様々な工芸品の材料としても使われ、人々の暮らしに深く根付いています。",
-    "translation": "南韓的傳統紙張「韓紙」的製作技術以及與之相關的生活文化，已被登錄為聯合國教科文組織的無形文化遺產。在會議中，其傳統知識與文化實踐受到了高度評價。韓紙以楮樹樹皮纖維為主要原料。自古以來，它不僅用於書寫文字，還作為壁紙和各種工藝品的材料，深深植根於人們的日常生活之中。",
+    "source_note": "KBS World 日文文化",
+    "title": "韓国の伝統紙韓紙がユネスコ無形文化遺産に登録",
+    "summary": "韓国の伝統的な紙である韓紙の製作技術がユネスコ無形文化遺産に登録されました。",
+    "content": "韓国<ruby>伝<rt>でん</rt></ruby><ruby>統<rt>とう</rt></ruby>の<ruby>紙<rt>かみ</rt></ruby>である<ruby>韓<rt>はん</rt></ruby><ruby>紙<rt>し</rt></ruby>の<ruby>製<rt>せい</rt></ruby><ruby>作<rt>さく</rt></ruby><ruby>技<rt>ぎ</rt></ruby><ruby>術<rt>じゅつ</rt></ruby>や、それにまつわる<ruby>生<rt>い</rt></ruby>き<ruby>方<rt>かた</rt></ruby>や<ruby>文<rt>ぶん</rt></ruby><ruby>化<rt>か</rt></ruby>が、ユネスコの<ruby>無<rt>む</rt></ruby><ruby>形<rt>けい</rt></ruby><ruby>文<rt>ぶん</rt></ruby><ruby>化<rt>か</rt></ruby><ruby>遺<rt>い</rt></ruby><ruby>産<rt>さん</rt></ruby>に<ruby>登<rt>とう</rt></ruby><ruby>録<rt>ろく</rt></ruby>されました。<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby>、<ruby>人<rt>ひと</rt></ruby>々の<ruby>暮<rt>く</rt></ruby>らしに<ruby>深<rt>ふか</rt></ruby>く<ruby>関<rt>かん</rt></ruby>わってきた<ruby>大<rt>だい</rt></ruby><ruby>切<rt>せつ</rt></ruby>な<ruby>遺<rt>い</rt></ruby><ruby>産<rt>さん</rt></ruby>です。\n\n<ruby>韓<rt>はん</rt></ruby><ruby>紙<rt>し</rt></ruby>は<ruby>木<rt>き</rt></ruby>の<ruby>皮<rt>かわ</rt></ruby>の<ruby>繊<rt>せん</rt></ruby><ruby>維<rt>い</rt></ruby>を<ruby>主<rt>おも</rt></ruby>な<ruby>原<rt>げん</rt></ruby><ruby>料<rt>りょう</rt></ruby>として<ruby>作<rt>つく</rt></ruby>られています。<ruby>昔<rt>むかし</rt></ruby>から<ruby>文<rt>ぶん</rt></ruby><ruby>字<rt>じ</rt></ruby>を<ruby>書<rt>か</rt></ruby>くためだけでなく、<ruby>家<rt>いえ</rt></ruby>の<ruby>建<rt>た</rt></ruby>て<ruby>具<rt>ぐ</rt></ruby>や<ruby>壁<rt>かべ</rt></ruby><ruby>紙<rt>がみ</rt></ruby>、さまざまな<ruby>工<rt>こう</rt></ruby><ruby>芸<rt>げい</rt></ruby><ruby>品<rt>ひん</rt></ruby>の<ruby>材<rt>ざい</rt></ruby><ruby>料<rt>りょう</rt></ruby>としても<ruby>使<rt>つか</rt></ruby>われてきました。<ruby>今<rt>こん</rt></ruby><ruby>後<rt>ご</rt></ruby>もその<ruby>美<rt>うつく</rt></ruby>しい<ruby>文<rt>ぶん</rt></ruby><ruby>化<rt>か</rt></ruby>が<ruby>受<rt>う</rt></ruby>け<ruby>継<rt>つ</rt></ruby>がれていくことが<ruby>期<rt>き</rt></ruby><ruby>待<rt>たい</rt></ruby>されています。",
+    "audio_text": "韓国伝統の紙である韓紙の製作技術や、それにまつわる生き方や文化が、ユネスコの無形文化遺産に登録されました。長い間、人々の暮らしに深く関わってきた大切な遺産です。韓紙は木の皮の繊維を主な原料として作られています。昔から文字を書くためだけでなく、家の建具や壁紙、さまざまな工芸品の材料としても使われてきました。今後もその美しい文化が受け継がれていくことが期待されています。",
+    "translation": "韓國傳統紙張「韓紙」的製作技術以及與之相關的生活方式與文化，已被登錄為聯合國教科文組織非物質文化遺產。這是長期以來深深融入人們生活的珍貴遺產。\n\n韓紙是以樹皮纖維為主要原料製作而成的。自古以來，它不僅用於書寫文字，還被用作房屋門窗、壁紙以及各種工藝品的材料。人們期待這項美麗的文化在未來也能夠代代相傳下去。",
     "vocab": [
       {
         "word": "伝統（でんとう）",
@@ -58,67 +57,68 @@
         "example_zh": "這個城鎮保留著古老的傳統。"
       },
       {
-        "word": "登録（とうろく）",
-        "pos": "名詞 / 動詞",
-        "meaning": "登錄、註冊",
-        "example": "新しい文化財が遺産として登録された。",
-        "example_zh": "新的文化財產被登錄為遺產。"
-      },
-      {
-        "word": "原料（げんりょう）",
+        "word": "材料（ざいりょう）",
         "pos": "名詞",
-        "meaning": "原料",
-        "example": "この紙の原料は木の繊維です。",
-        "example_zh": "這種紙的原料是木頭纖維。"
+        "meaning": "材料、原料",
+        "example": "美味しい料理には新鮮な材料が必要です。",
+        "example_zh": "美味的料理需要新鮮的材料。"
       },
       {
-        "word": "根付く（ねづく）",
-        "pos": "動詞",
-        "meaning": "根深蒂固、扎根",
-        "example": "その習慣は人々の生活に根付いている。",
-        "example_zh": "那個習俗已經在人們的生活中扎根。"
+        "word": "深く（ふかく）",
+        "pos": "副詞",
+        "meaning": "深深地",
+        "example": "その本は私の心に深く残りました。",
+        "example_zh": "那本書深深地留在我心中。"
+      },
+      {
+        "word": "期待（きたい）",
+        "pos": "名詞・動詞",
+        "meaning": "期待、期望",
+        "example": "新しいプロジェクトに大きな期待が寄せられています。",
+        "example_zh": "人們對這個新專案寄予厚望。"
       }
-    ]
+    ],
+    "zh_title": "韓國傳統紙張「韓紙」的製作技術以及與之相關的生活方式與文化，已被登錄為…"
   },
   "vi": {
     "level": "CEFR B1",
-    "source_note": "Thanh Niên - Cây mai đẹp nhất Đồng Nai và đời sống văn hóa",
-    "title": "Hành trình chăm sóc cây mai vàng rực rỡ tại Đồng Nai",
-    "zh_title": "越南同奈省備受矚目的黃梅花護理與文化之旅",
-    "content": "Sau nhiều năm chăm sóc cẩn thận và để cây nghỉ ngơi, cây mai vàng nổi tiếng tại Đồng Nai đã bung nở rực rỡ vào dịp tết. Hình ảnh những cánh hoa vàng tươi thu hút đông đảo người dân đến chiêm ngưỡng và chụp ảnh lưu niệm. Trước khi được chuyển về trồng tại một ngôi chùa yên bình, cây mai này đã trở thành một biểu tượng quen thuộc của mùa xuân địa phương. Câu chuyện này cho thấy sự tận tâm của người dân trong việc gìn giữ vẻ đẹp thiên nhiên và truyền thống văn hóa lâu đời.",
-    "audio_text": "Sau nhiều năm chăm sóc cẩn thận và để cây nghỉ ngơi, cây mai vàng nổi tiếng tại Đồng Nai đã bung nở rực rỡ vào dịp tết. Hình ảnh những cánh hoa vàng tươi thu hút đông đảo người dân đến chiêm ngưỡng và chụp ảnh lưu niệm. Trước khi được chuyển về trồng tại một ngôi chùa yên bình, cây mai này đã trở thành một biểu tượng quen thuộc của mùa xuân địa phương. Câu chuyện này cho thấy sự tận tâm của người dân trong việc gìn giữ vẻ đẹp thiên nhiên và truyền thống văn hóa lâu đời.",
-    "translation": "經過多年精心照料與休養生息，同奈省那棵著名的黃梅花在農曆新年期間綻放出了燦爛的花朵。金黃色的花瓣吸引了許多民眾前來觀賞並拍照留念。在被轉移到一座寧靜的寺廟種植之前，這棵梅花樹已經成為當地春季熟悉的象徵。這個故事展現了民眾在守護自然美景與悠久文化傳統方面的奉獻精神。",
+    "source_note": "Gia đình & Xã hội",
+    "title": "Hành động dũng cảm cứu người trên đường ray xe lửa",
+    "zh_title": "鐵軌旁英勇救人的動人時刻",
+    "content": "Vào một buổi chiều bình thường tại khu dân cư nhỏ, một sự việc bất ngờ đã thu hút sự chú ý của mọi người. Khi thấy người hàng xóm nằm bất động ngay giữa đường ray trong lúc đoàn tàu đang lao tới, một người đàn ông đã không ngần ngại lao ra cứu giúp. Nhờ hành động dũng cảm và quyết đoán vào thời khắc quan trọng đó, anh đã giành lại sự sống cho nạn nhân ngay trước khi tai nạn thảm khốc xảy ra. Câu chuyện này nhanh chóng lan trong cộng đồng, nhắc nhở tất cả chúng ta về lòng tốt và tinh thần tương thân tương ái trong cuộc sống hàng ngày.",
+    "audio_text": "Vào một buổi chiều bình thường tại khu dân cư nhỏ, một sự việc bất ngờ đã thu hút sự chú ý của mọi người. Khi thấy người hàng xóm nằm bất động ngay giữa đường ray trong lúc đoàn tàu đang lao tới, một người đàn ông đã không ngần ngại lao ra cứu giúp. Nhờ hành động dũng cảm và quyết đoán vào thời khắc quan trọng đó, anh đã giành lại sự sống cho nạn nhân ngay trước khi tai nạn thảm khốc xảy ra. Câu chuyện này nhanh chóng lan truyền trong cộng đồng, nhắc nhở tất cả chúng ta về lòng tốt và tinh thần tương thân tương ái trong cuộc sống hàng ngày.",
+    "translation": "在小社區的一個普通下午，一件意想不到的事情吸引了大家的注意。當看到鄰居一動不動地躺在鐵軌正中央、而火車正疾馳而來時毫不猶豫地衝出去救人。\n\n憑藉在那關鍵時刻的勇敢與果斷決定，他在悲慘事故發生前夕為受害者搶回了生命。這個故事在社區中迅速流傳開來，提醒著我們所有人在日常生活中善良與守望相助的精神。",
     "vocab": [
       {
-        "word": "chăm sóc",
-        "pos": "v.",
-        "meaning": "照顧、照料",
-        "example": "Người thợ vườn chăm sóc cây mai rất cẩn thận.",
-        "example_zh": "園藝師傅非常仔細地照顧梅樹。"
+        "word": "bình thường",
+        "pos": "adj.",
+        "meaning": "平常的、普通的",
+        "example": "Đây chỉ là một ngày làm việc bình thường của chúng tôi.",
+        "example_zh": "這只是我們平凡的工作日。"
       },
       {
-        "word": "bung nở",
-        "pos": "v.",
-        "meaning": "盛開、綻放",
-        "example": "Những bông hoa bắt đầu bung nở vào mùa xuân.",
-        "example_zh": "花朵在春天開始盛開。"
+        "word": "dũng cảm",
+        "pos": "adj.",
+        "meaning": "勇敢的",
+        "example": "Cậu bé rất dũng cảm khi giúp đỡ người khác.",
+        "example_zh": "這位男孩在幫助別人時非常勇敢。"
       },
       {
-        "word": "chiêm ngưỡng",
-        "pos": "v.",
-        "meaning": "欣賞、瞻仰",
-        "example": "Nhiều du khách đến để chiêm ngưỡng cảnh đẹp.",
-        "example_zh": "許多遊客前來欣賞美景。"
+        "word": "quyết đoán",
+        "pos": "adj.",
+        "meaning": "果斷的",
+        "example": "Nhà quản lý cần phải quyết đoán trong mọi tình huống.",
+        "example_zh": "管理者在各種情況下都必須果斷。"
       },
       {
-        "word": "giữ gìn",
-        "pos": "v.",
-        "meaning": "維護、保持",
-        "example": "Chúng ta cần giữ gìn các truyền thống văn hóa.",
-        "example_zh": "我們需要維護傳統文化。"
+        "word": "cuộc sống",
+        "pos": "n.",
+        "meaning": "生活",
+        "example": "Mọi người đều mong muốn có một cuộc sống bình yên.",
+        "example_zh": "每個人都希望能過著平靜的生活。"
       }
     ]
   },
-  "article_id": "2026-12-03",
+  "article_id": "2026-12-04",
   "is_test": false
 }
