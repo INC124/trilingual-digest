@@ -1,8 +1,9 @@
-name: Daily Trilingual Digest Auto Generator
+name: Trilingual Digest Auto Generator
 
 on:
   schedule:
-    - cron: '45 21 * * *' # UTC 21:45 = 台灣時間每天早上 05:45
+    # UTC 21:45 (週一、週四) = 台灣時間 05:45 (週二、週五)
+    - cron: '45 21 * * 1,4'
   workflow_dispatch: # 允許在 GitHub 網頁上手動點擊按鈕立即測試執行
     inputs:
       version_suffix:
@@ -47,7 +48,7 @@ jobs:
           git config user.name "Daily Digest Bot"
           git config user.email "bot@users.noreply.github.com"
           git add .
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto update daily digest" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto update trilingual digest" && git push)
 
       - name: Send LINE Notification
         env:
