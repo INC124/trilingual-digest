@@ -1,124 +1,123 @@
 {
-  "date": "2026-12-05",
-  "angle": "節慶習俗、季節更迭與地方風情",
+  "date": "2026-12-08",
+  "angle": "貼近日常的生活文化與飲食小故事",
   "en": {
     "level": "GEPT Intermediate",
     "source_note": "Spoon & Tamago",
-    "title": "Public Art Transforms Tokyo's Winter Streets During ARTE TOKYO",
-    "zh_title": "公共藝術在冬季東京街頭展現獨特魅力",
-    "content": "As winter arrives in the Japanese capital, the citywide art festival known as ARTE TOKYO is transforming public spaces into a massive outdoor gallery. Running through December 31, the event brings together architects, designers, and local artists to install creative pieces across streets, parks, and plazas. Visitors walking through the chilly December air can easily encounter surprising sculptures and interactive light installations in unexpected corners of the city.\n\nThis festival invites both residents and tourists to experience urban spaces in a completely new way. Instead of viewing art inside quiet museums, people can enjoy modern sculptures while commuting or shopping. These creative displays add warmth and color to the busy winter season, making every daily walk through Tokyo an engaging cultural journey.",
-    "audio_text": "As winter arrives in the Japanese capital, the citywide art festival known as ARTE TOKYO is transforming public spaces into a massive outdoor gallery. Running through December 31, the event brings together architects, designers, and local artists to install creative pieces across streets, parks, and plazas. Visitors walking through the chilly December air can easily encounter surprising sculptures and interactive light installations in unexpected corners of the city. This festival invites both residents and tourists to experience urban spaces in a completely new way. Instead of viewing art inside quiet museums, people can enjoy modern sculptures while commuting or shopping. These creative displays add warmth and color to the busy winter season, making every daily walk through Tokyo an engaging cultural journey.",
-    "translation": "隨著冬季降臨日本首都，被稱為 ARTE TOKYO 的全市藝術節正將公共空間轉化為巨大的戶外藝廊。活動將持續至 12 月 31 日，匯聚了建築師、設計師與當地藝術家，在街道、公園和廣場各處設置創意作品。漫步在寒冷 12 月空氣中的遊客，很容易在城市的意料之外轉角處偶遇驚喜的雕塑與互動燈光裝置。這個展覽邀請居民和遊客以全新方式體驗都市空間。人們不用走進安靜的博物館看展，而是在通勤或購物時就能欣賞現代雕塑。這些創意展示為忙碌的冬季增添了溫暖與色彩，讓東京的每一趟日常散步都變成迷人的文化之旅。",
+    "title": "Discovering Public Art Across Tokyo During ARTE TOKYO",
+    "zh_title": "在東京街頭探索 ARTE TOKYO 公共藝術節",
+    "content": "As winter arrives in the Japanese capital, ordinary street corners and public parks are transforming into an expansive outdoor gallery. Running through December 31, the ARTE TOKYO festival brings together creative designers, architects, and technologists to display inspiring works in everyday spaces. Instead of visiting a quiet museum, residents and tourists can encounter breathtaking sculptures and digital installations while walking to the train station or grabbing morning coffee.\n\nThis citywide project encourages people to slow down and notice the subtle details of urban design around them. Visitors might stumble upon a glowing installation tucked inside a bustling plaza or an interactive sculpture that reacts to passersby. By turning public areas into open creative stages, the festival bridges the gap between high art and daily life, making contemporary culture accessible to everyone in the city.",
+    "audio_text": "As winter arrives in the Japanese capital, ordinary street corners and public parks are transforming into an expansive outdoor gallery. Running through December 31, the ARTE TOKYO festival brings together creative designers, architects, and technologists to display inspiring works in everyday spaces. Instead of visiting a quiet museum, residents and tourists can encounter breathtaking sculptures and digital installations while walking to the train station or grabbing morning coffee. This citywide project encourages people to slow down and notice the subtle details of urban design around them. Visitors might stumble upon a glowing installation tucked inside a bustling plaza or an interactive sculpture that reacts to passersby. By turning public areas into open creative stages, the festival bridges the gap between high art and daily life, making contemporary culture accessible to everyone in the city.",
+    "translation": "隨著冬季降臨日本首都，尋常的街角與公共公園正轉變為一座廣闊的戶外藝廊。展期持續到12月31日的「ARTE TOKYO」藝術節匯聚了富有創意的設計師、建築師與技術專家，在日常空間中展示引人深思的作品。居民與遊客不必造訪安靜的博物館，而是在步行去車站或買早咖啡時，就能巧遇令人屏息的雕塑與數位裝置。\n\n這個橫跨全市的企劃鼓勵人們放慢腳步，注意到周遭都市設計中的微妙細節。訪客可能會在喧鬧的廣場裡發現發光的藝術裝置，或是遇到會對路人做出反應的互動雕塑。透過將公共區域變成開放的創意舞台，這項藝術節拉近了高雅藝術與日常生活之間的距離，讓城市的每個人都能輕鬆接觸當代文化。",
     "vocab": [
       {
         "word": "transform",
         "pos": "v.",
         "meaning": "轉變、改造",
-        "example": "The art festival transforms public spaces into an outdoor gallery.",
-        "example_zh": "這個藝術節將公共空間轉化為戶外藝廊。"
-      },
-      {
-        "word": "install",
-        "pos": "v.",
-        "meaning": "安裝、設置",
-        "example": "Workers will install new lights in the park tomorrow.",
-        "example_zh": "工人們明天將在公園安裝新的燈飾。"
+        "example": "Ordinary parks are transforming into an outdoor gallery.",
+        "example_zh": "普通的公園正在轉變成一座戶外藝廊。"
       },
       {
         "word": "encounter",
         "pos": "v.",
         "meaning": "偶遇、遭遇",
-        "example": "Visitors can encounter surprising sculptures on the street.",
-        "example_zh": "遊客可以在街上偶遇令人驚喜的雕塑。"
+        "example": "Tourists can encounter breathtaking sculptures during their walk.",
+        "example_zh": "遊客在散步時可以偶遇令人屏息的雕塑。"
       },
       {
-        "word": "resident",
-        "pos": "n.",
-        "meaning": "居民",
-        "example": "Local residents enjoy walking in the park every morning.",
-        "example_zh": "當地居民每天早上都喜歡在公園散步。"
+        "word": "stumble upon",
+        "pos": "phr.",
+        "meaning": "偶然發現、無意中找到",
+        "example": "Visitors might stumble upon a glowing installation in the plaza.",
+        "example_zh": "訪客可能會在廣場上偶然發現發光的裝置藝術。"
+      },
+      {
+        "word": "accessible",
+        "pos": "adj.",
+        "meaning": "易接近的、可取得的",
+        "example": "The festival makes contemporary culture accessible to everyone.",
+        "example_zh": "這個藝術節讓每個人都能輕鬆接觸當代文化。"
       }
     ]
   },
   "ja": {
     "level": "JLPT N3",
     "source_note": "KBS World 日文文化",
-    "title": "韓国の伝統紙韓紙がユネスコ無形文化遺産に登録",
-    "zh_title": "韓國傳統紙張「韓紙」登錄無形文化遺產",
-    "content": "<ruby>韓国<rt>かんこく</rt></ruby>の<ruby>伝統的<rt>でんとうてき</rt></ruby>な<ruby>紙<rt>かみ</rt></ruby>である<ruby>韓紙<rt>はんし</rt></ruby>の<ruby>製作<rt>せいさく</rt></ruby><ruby>技術<rt>ぎじゅつ</rt></ruby>が、ユネスコ<ruby>無形<rt>むけい</rt></ruby><ruby>文化<rt>ぶんか</rt></ruby><ruby>遺産<rt>いさん</rt></ruby>に<ruby>登録<rt>とうろく</rt></ruby>されました。コウゾの<ruby>樹皮<rt>じゅひ</rt></ruby>を<ruby>主<rt>おも</rt></ruby>な<ruby>原料<rt>げんりょう</rt></ruby>とする<ruby>韓紙<rt>はんし</rt></ruby>は、<ruby>古<rt>ふる</rt></ruby>くから<ruby>文字<rt>もじ</rt></ruby>を<ruby>書<rt>か</rt></ruby>くだけでなく、<ruby>建具<rt>たてぐ</rt></ruby>や<ruby>壁紙<rt>かべがみ</rt></ruby>、<ruby>工芸品<rt>こうげいひん</rt></ruby>の<ruby>材料<rt>ざいりょう</rt></ruby>としても<ruby>人々<rt>ひとびと</rt></ruby>の<ruby>暮<rt>く</rt></ruby>らしに<ruby>深<rt>ふか</rt></ruby>く<ruby>根付<rt>ねづ</rt></ruby>いてきました。\n\n<ruby>今回<rt>こんかい</rt></ruby>の<ruby>登録<rt>とうろく</rt></ruby>により、<ruby>韓紙<rt>はんし</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る<ruby>職人<rt>しょくにん</rt></ruby>たちの<ruby>長年<rt>ながねん</rt></ruby>の<ruby>努力<rt>どりょく</rt></ruby>が<ruby>世界的<rt>せかいてき</rt></ruby>に<ruby>認<rt>みと</rt></ruby>められました。<ruby>現地<rt>げんち</rt></ruby>では、<ruby>伝統的<rt>でんとうてき</rt></ruby>な<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>次世代<rt>じせだい</rt></ruby>へ<ruby>引<rt>ひ</rt></ruby>き<ruby>継<rt>つ</rt></ruby>ぐための<ruby>新<rt>あたら</rt></ruby>しい<ruby>取<rt>と</rt></ruby>り<ruby>組<rt>く</rt></ruby>みが<ruby>始<rt>はじ</rt></ruby>まっています。これからの<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>季節<rt>きせつ</rt></ruby>、<ruby>温<rt>あたた</rt></ruby>かみのある<ruby>韓紙<rt>はんし</rt></ruby>で<ruby>作<rt>つく</rt></ruby>られた<ruby>灯<rt>あか</rt></ruby>りが<ruby>多<rt>おお</rt></ruby>くの<ruby>家庭<rt>かてい</rt></ruby>やイベント<ruby>会場<rt>かいじょう</rt></ruby>を<ruby>優<rt>やさ</rt></ruby>しく<ruby>照<rt>て</rt></ruby>らし<ruby>出<rt>だ</rt></ruby>します。",
-    "audio_text": "韓国の伝統的な紙である韓紙の製作技術が、ユネスコ無形文化遺産に登録されました。コウゾの樹皮を主な原料とする韓紙は、古くから文字を書くだけでなく、建具や壁紙、工芸品の材料としても人々の暮らしに深く根付いてきました。今回の登録により、韓紙を作る職人たちの長年の努力が世界的に認められました。現地では、伝統的な技術を次世代へ引き継ぐための新しい取り組みが始まっています。これからの冬の季節、温かみのある韓紙で作られた灯りが多くの家庭やイベント会場を優しく照らし出します。",
-    "translation": "韓國的傳統紙張「韓紙」的製作技術已獲登錄為聯合國教科文組織無形文化遺產。以桑樹皮為主要原料的韓紙，自古以來不僅用於書寫文字，也作為門窗、壁紙以及工藝品的材料，深深扎根於人們的日常生活中。隨著這次的登錄，製作韓紙的工匠們長年的努力得到了世界的認可。當地已經開始推動將傳統技術傳承至下個世代的新措施。在接下來的冬季，由充滿溫潤感的韓紙所製成的燈飾，將柔和地照亮許多家庭與活動會場。",
+    "title": "韓国の伝統的な紙 韓紙がユネスコ無形文化遺産に登録",
+    "zh_title": "南韓傳統紙張「韓紙」獲登無形文化遺產",
+    "content": "韓国<ruby>南部<rt>なんぶ</rt></ruby>の<ruby>伝統<rt>でんとう</rt></ruby>的な<ruby>紙<rt>かみ</rt></ruby>である「<ruby>韓紙<rt>はんし</rt></ruby>」の<ruby>製作<rt>せいさく</rt></ruby><ruby>技術<rt>ぎじゅつ</rt></ruby>が、ユネスコの<ruby>無形<rt>むけい</rt></ruby><ruby>文化<rt>ぶんか</rt></ruby><ruby>遺産<rt>いさん</rt></ruby>に<ruby>登録<rt>とうろく</rt></ruby>されました。コウゾの<ruby>樹皮<rt>じひ</rt></ruby>を<ruby>主<rt>おも</rt></ruby>な<ruby>原料<rt>げんりょう</rt></ruby>とするこの<ruby>紙<rt>かみ</rt></ruby>は、<ruby>古<rt>ふる</rt></ruby>くから<ruby>人<rt>ひと</rt></ruby>々の<ruby>暮<rt>く</rt></ruby>らしに<ruby>深<rt>ふか</rt></ruby>く<ruby>根付<rt>ねづ</rt></ruby>いてきました。\n\n<ruby>文字<rt>もじ</rt></ruby>を<ruby>書<rt>か</rt></ruby>くだけでなく、<ruby>建具<rt>たてぐ</rt></ruby>の<ruby>貼<rt>は</rt></ruby>り<ruby>紙<rt>かみ</rt></ruby>や<ruby>様々<rt>さまざま</rt></ruby>な<ruby>工芸<rt>こうげい</rt></ruby><ruby>品<rt>ひん</rt></ruby>の<ruby>材料<rt>ざいりょう</rt></ruby>としても<ruby>利用<rt>りよう</rt></ruby>されています。<ruby>今回<rt>こんかい</rt></ruby>の<ruby>登録<rt>とうろく</rt></ruby>により、その<ruby>貴重<rt>きちょう</rt></ruby>な<ruby>伝統<rt>でんとう</rt></ruby><ruby>文化<rt>ぶんか</rt></ruby>が<ruby>世界中<rt>せかいじゅう</rt></ruby>に<ruby>注目<rt>ちゅうもく</rt></ruby>されています。",
+    "audio_text": "韓国南部の伝統的な紙である「韓紙」の製作技術が、ユネスコの無形文化遺産に登録されました。コウゾの樹皮を主な原料とする紙は、古くから人々の暮らしに深く根付いてきました。文字を書くだけでなく、建具の張り紙や様々な工芸品の材料としても利用されています。今回の登録により、その貴重な伝統文化が世界中に注目されています。",
+    "translation": "南韓南部的傳統紙張「韓紙」的製作技術，已被聯合國教科文組織登錄為無形文化遺產。這種以構樹樹皮為主要原料的紙張，自古以來就深深扎根於人們的生活之中。它不僅用來書寫文字，也被用作門窗糊紙以及各種工藝品的材料。隨著這次的登錄，這項珍貴的傳統文化正受到全世界的關注。",
     "vocab": [
       {
-        "word": "伝統 (でんとう)",
-        "pos": "名詞",
-        "meaning": "傳統",
-        "example": "韓国の伝統的な紙がユネスコに登録された。",
-        "example_zh": "韓國的傳統紙張已被登錄至聯合國教科文組織。"
+        "word": "伝統的（でんとうてき）",
+        "pos": "形容動詞",
+        "meaning": "傳統的",
+        "example": "これは韓国の伝統的な紙です。",
+        "example_zh": "這是南韓的傳統紙張。"
       },
       {
-        "word": "原料 (げんりょう)",
+        "word": "原料（げんりょう）",
         "pos": "名詞",
         "meaning": "原料",
-        "example": "この紙は木の皮を主な原料として作られている。",
-        "example_zh": "這張紙是以樹皮為主要原料製作的。"
+        "example": "植物の樹皮を主な原料とします。",
+        "example_zh": "以植物樹皮作為主要原料。"
       },
       {
-        "word": "暮らし (くらし)",
-        "pos": "名詞",
-        "meaning": "生活、日子",
-        "example": "その技術は人々の暮らしに深く根付いている。",
-        "example_zh": "該技術深深扎根於人們的日常生活中。"
-      },
-      {
-        "word": "照らし出す (てらしだす)",
+        "word": "根付く（ねづく）",
         "pos": "動詞",
-        "meaning": "照亮、照射出來",
-        "example": "明かりが暗い部屋を優しく照らし出す。",
-        "example_zh": "燈光溫柔地照亮了昏暗的房間。"
+        "meaning": "扎根、深入民間",
+        "example": "その習慣は人々の暮らしに根付いています。",
+        "example_zh": "那個習俗已經扎根於人們的生活中。"
+      },
+      {
+        "word": "貴重（きちょう）",
+        "pos": "形容動詞",
+        "meaning": "珍貴的",
+        "example": "これは貴重な文化財です。",
+        "example_zh": "這是一件珍貴的文化財產。"
       }
     ]
   },
   "vi": {
     "level": "CEFR B1",
-    "source_note": "Thanh Niên",
-    "title": "Thị trường thưởng tết cuối năm đang ấm dần lên tại các doanh nghiệp",
-    "summary": "Mùa thưởng tết ấm dần",
-    "zh_title": "年末企業年終獎金市場逐漸回溫升溫",
-    "content": "Những ngày đầu tháng mười hai, không khí tại nhiều doanh nghiệp Việt Nam bắt đầu nhộn nhịp hơn khi bức tranh thưởng tết ghi nhận sự phục hồi tích cực. Không đơn thuần là khoản thu nhập bổ sung giúp người lao động sắm sửa cho dịp năm mới, các khoản thưởng này còn thể hiện tín hiệu lạc quan về đơn hàng sản xuất trong năm qua. Nhiều công ty đang nỗ lực chuẩn bị các chính sách đãi ngộ tốt nhất nhằm giữ chân nhân sự sau một năm nhiều biến động. Người lao động kỳ vọng vào một chu kỳ tăng trưởng mới, mang lại sự ổn định tài chính và một cái tết trọn vẹn hơn bên gia đình sau nhiều tháng làm việc vất vả.",
-    "audio_text": "Những ngày đầu tháng mười hai, không khí tại nhiều doanh nghiệp Việt Nam bắt đầu nhộn nhịp hơn khi bức tranh thưởng tết ghi nhận sự phục hồi tích cực. Không đơn thuần là khoản thu nhập bổ sung giúp người lao động sắm sửa cho dịp năm mới, các khoản thưởng này còn thể hiện tín hiệu lạc quan về đơn hàng sản xuất trong năm qua. Nhiều công ty đang nỗ lực chuẩn bị các chính sách đãi ngộ tốt nhất nhằm giữ chân nhân sự sau một năm nhiều biến động. Người lao động kỳ vọng vào một chu kỳ tăng trưởng mới, mang lại sự ổn định tài chính và một cái tết trọn vẹn hơn bên gia đình sau nhiều tháng làm việc vất vả.",
-    "translation": "進入十二月初，越南許多企業的氣氛開始熱鬧起來，年終獎金的整體情況呈現出積極的復甦跡象。這些獎金不單單是幫助勞動者為新年採買的額外收入，也反映出過去一年生產訂單的樂觀信號。許多公司正努力準備最佳的福利政策，以便在經歷充滿變動的一年後留住人才。勞動者們則期盼著一個新的成長週期，在經過數月的辛勤工作後，能為家庭帶來財務穩定和一個更圓滿的農曆新年。",
+    "source_note": "Tuổi Trẻ",
+    "title": "Chính sách miễn phí xe buýt nội tỉnh tại TP.HCM đến cuối năm 2027",
+    "zh_title": "胡志明市內地鐵公車免費政策延長至2027年底",
+    "content": "Ủy ban Nhân dân Thành phố Hồ Chí Minh vừa trình dự thảo nghị quyết kéo dài chính sách miễn phí xe buýt nội tỉnh đến hết ngày 31 tháng 12 năm 2027. Quyết định này nhằm khuyến khích người dân sử dụng phương tiện giao thông công cộng, từ đó góp phần giảm thiểu tình trạng kẹt xe và ô nhiễm môi trường trong khu vực đô thị. Khi sử dụng dịch vụ, hành khách tiếp tục thực hiện việc xác thực thẻ hoặc mã QR lúc lên xe tương tự như giai đoạn trước. Nhiều người dân địa phương bày tỏ sự ủng hộ đối với chính sách thiết thực này, vì nó giúp họ tiết kiệm một khoản chi phí đáng kể trong bối cảnh sinh hoạt phí ngày càng tăng cao.",
+    "audio_text": "Ủy ban Nhân dân Thành phố Hồ Chí Minh vừa trình dự thảo nghị quyết kéo dài chính sách miễn phí xe buýt nội tỉnh đến hết ngày 31 tháng 12 năm 2027. Quyết định này nhằm khuyến khích người dân sử dụng phương tiện giao thông công cộng, từ đó góp phần giảm thiểu tình trạng kẹt xe và ô nhiễm môi trường trong khu vực đô thị. Khi sử dụng dịch vụ, hành khách tiếp tục thực hiện việc xác thực thẻ hoặc mã QR lúc lên xe tương tự như giai đoạn trước. Nhiều người dân địa phương bày tỏ sự ủng hộ đối với chính sách thiết thực này, vì nó giúp họ tiết kiệm một khoản chi phí đáng kể trong bối cảnh sinh hoạt phí ngày càng tăng cao.",
+    "translation": "胡志明市人民委員會剛提交了一份決議草案，將市內公車免費政策延長至2027年12月31日。這項決議旨在鼓勵民眾使用大眾運輸工具，進而有助於減少都會區的交通堵塞與環境汙染情況。\n\n當使用這項服務時，乘客在上車時仍需像前一階段一樣進行刷卡或QR Code驗票。許多當地居民對這項實用的政策表示支持，因為在生活費日益高漲的背景下，這有助於他們節省一筆可觀的開銷。",
     "vocab": [
       {
-        "word": "doanh nghiệp",
-        "pos": "n.",
-        "meaning": "企業、公司",
-        "example": "Nhiều doanh nghiệp đang chuẩn bị tiền thưởng tết cho nhân viên.",
-        "example_zh": "許多企業正在為員工準備年終獎金。"
-      },
-      {
-        "word": "phục hồi",
+        "word": "khuyến khích",
         "pos": "v.",
-        "meaning": "恢復、復甦",
-        "example": "Thị trường việc làm đang có dấu hiệu phục hồi rõ rệt.",
-        "example_zh": "就業市場正出現明顯的復甦跡象。"
+        "meaning": "鼓勵",
+        "example": "Chính sách này nhằm khuyến khích người dân đi xe buýt.",
+        "example_zh": "這項政策旨在鼓勵民眾搭乘公車。"
       },
       {
-        "word": "thu nhập",
+        "word": "giao thông công cộng",
         "pos": "n.",
-        "meaning": "收入",
-        "example": "Người lao động mong muốn có thêm thu nhập vào cuối năm.",
-        "example_zh": "勞動者希望能在年底獲得更多收入。"
+        "meaning": "大眾運輸",
+        "example": "Nhiều người chọn phương tiện giao thông công cộng hằng ngày.",
+        "example_zh": "許多人每天選擇大眾運輸工具。"
       },
       {
-        "word": "kỳ vọng",
-        "pos": "v./n.",
-        "meaning": "期望、期待",
-        "example": "Chúng ta kỳ vọng vào một năm kinh tế phát triển hơn.",
-        "example_zh": "我們期盼經濟發展更好的一年。"
+        "word": "thiết thực",
+        "pos": "adj.",
+        "meaning": "實用的、務實的",
+        "example": "Đây là một chính sách thiết thực cho người dân.",
+        "example_zh": "這是一項對民眾很實用的政策。"
+      },
+      {
+        "word": "tiết kiệm",
+        "pos": "v.",
+        "meaning": "節省",
+        "example": "Chính sách này giúp gia đình tiết kiệm chi phí.",
+        "example_zh": "這項政策有助於家庭節省開銷。"
       }
     ]
   },
-  "article_id": "2026-12-05",
+  "article_id": "2026-12-08",
   "is_test": false
 }
