@@ -225,7 +225,7 @@ def main():
         )
     else:
         message_text = (
-            f"🌅 早安！今天的 Daily Trilingual Digest ({d_str}) 文章已準備好囉：\n\n"
+            f"📰 您好！本期的 Daily Trilingual Digest ({d_str}) 文章已準備好囉：\n\n"
             f"🇬🇧 EN：{en_title}\n"
             f"🇯🇵 JA：{ja_title}\n"
             f"🇻🇳 VI：{vi_title}\n\n"
