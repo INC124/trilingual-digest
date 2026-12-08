@@ -50,6 +50,7 @@ MONTH_DAY_EN = NOW.strftime("%B %d")
 OUTPUT_DIR = "."
 AUDIO_DIR = os.path.join(OUTPUT_DIR, "audio")
 ARCHIVE_DIR = os.path.join(OUTPUT_DIR, "archive")
+RSS_POOL_FILE = os.path.join(OUTPUT_DIR, "rss_pool.json")
 os.makedirs(AUDIO_DIR, exist_ok=True)
 os.makedirs(ARCHIVE_DIR, exist_ok=True)
 
@@ -126,7 +127,7 @@ ANGLE_POOL = [
 ]
 
 # ==========================================
-# 3. RSS 素材抓取與抽樣
+# 3. RSS 素材抓取、累積池與歷史避重
 # ==========================================
 def clean_html_text(raw_html: str, max_len: int = 280) -> str:
     if not raw_html:
@@ -138,7 +139,7 @@ def clean_html_text(raw_html: str, max_len: int = 280) -> str:
     return text
 
 
-def fetch_single_rss(source_name: str, url: str, per_source_limit: int = 4) -> list:
+def fetch_single_rss(source_name: str, url: str, per_source_limit: int = 8) -> list:
     items = []
     try:
         resp = requests.get(url, headers=HEADERS, timeout=12)
@@ -166,16 +167,119 @@ def fetch_single_rss(source_name: str, url: str, per_source_limit: int = 4) -> l
     return items
 
 
+def load_rss_pool() -> dict:
+    empty = {"en": [], "ja": [], "vi": []}
+    if not os.path.exists(RSS_POOL_FILE):
+        return empty
+    try:
+        with open(RSS_POOL_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        if isinstance(data, dict):
+            return {k: list(data.get(k) or []) for k in ("en", "ja", "vi")}
+    except Exception as e:
+        print(f"⚠️ 讀取 {RSS_POOL_FILE} 失敗，改用空池：{e}")
+    return empty
+
+
+def save_rss_pool(pool_by_lang: dict) -> None:
+    try:
+        with open(RSS_POOL_FILE, "w", encoding="utf-8") as f:
+            json.dump(pool_by_lang, f, ensure_ascii=False, indent=2)
+    except Exception as e:
+        print(f"⚠️ 儲存 {RSS_POOL_FILE} 失敗：{e}")
+
+
+def load_recent_published_titles(limit_issues: int = 12) -> dict:
+    """從 archive/*.json 與 latest.json 蒐集近期已出刊的各語系標題，供避重參考。"""
+    recent_titles = {"en": [], "ja": [], "vi": []}
+    files = []
+
+    if os.path.isdir(ARCHIVE_DIR):
+        json_files = sorted(
+            [f for f in os.listdir(ARCHIVE_DIR) if f.endswith(".json")],
+            reverse=True,
+        )
+        files.extend(os.path.join(ARCHIVE_DIR, f) for f in json_files[:limit_issues])
+
+    latest_path = os.path.join(OUTPUT_DIR, "latest.json")
+    if os.path.exists(latest_path):
+        files.append(latest_path)
+
+    seen_keys = set()
+    for fp in files:
+        try:
+            with open(fp, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            records = (
+                data.get("articles")
+                if isinstance(data, dict) and isinstance(data.get("articles"), list)
+                else [data]
+            )
+            for rec in records:
+                if not isinstance(rec, dict):
+                    continue
+                key = str(rec.get("article_id") or rec.get("date") or fp)
+                if key in seen_keys:
+                    continue
+                seen_keys.add(key)
+                for lang in ("en", "ja", "vi"):
+                    sec = rec.get(lang)
+                    if isinstance(sec, dict):
+                        t = (sec.get("title") or "").strip()
+                        zt = (sec.get("zh_title") or "").strip()
+                        label = f"{t}（{zt}）" if (t and zt) else (t or zt)
+                        if label and label not in recent_titles[lang]:
+                            recent_titles[lang].append(label)
+        except Exception as e:
+            print(f"⚠️ 讀取歷史文章略過 [{fp}]: {e}")
+
+    return recent_titles
+
+
 def gather_rss_seeds() -> dict:
+    """合併新抓與舊累積的 RSS 素材（允許使用較舊條目），挑出候選池供寫作參考。"""
     seeds = {"en": [], "ja": [], "vi": []}
+    saved_pool = load_rss_pool()
+
     for lang, source_list in RSS_SOURCES.items():
-        pool = []
+        fresh_items = []
         for src in source_list:
-            fetched = fetch_single_rss(src["name"], src["url"], per_source_limit=4)
-            pool.extend(fetched)
-        random.shuffle(pool)
-        seeds[lang] = pool[:8]
-        print(f"✅ [{lang.upper()}] 共取得 {len(pool)} 則素材，抽樣 {len(seeds[lang])} 則供寫作參考")
+            fetched = fetch_single_rss(src["name"], src["url"], per_source_limit=8)
+            for item in fetched:
+                item["first_seen"] = TODAY_STR
+                item["used_count"] = 0
+            fresh_items.extend(fetched)
+
+        merged_map = {}
+        for old in saved_pool.get(lang, []):
+            k = (old.get("source", ""), old.get("title", ""))
+            if k[1]:
+                merged_map[k] = old
+        for new_item in fresh_items:
+            k = (new_item.get("source", ""), new_item.get("title", ""))
+            if k[1] and k not in merged_map:
+                merged_map[k] = new_item
+
+        # 保留近 120 筆較新條目 + 隨機留存 30 筆較舊素材（不一定要抓最新，舊資訊也可留存備用）
+        all_items = list(merged_map.values())
+        if len(all_items) > 150:
+            recent_part = all_items[-120:]
+            older_part = all_items[:-120]
+            random.shuffle(older_part)
+            all_items = older_part[:30] + recent_part
+
+        saved_pool[lang] = all_items
+
+        unused = [x for x in all_items if int(x.get("used_count", 0)) == 0]
+        candidates = unused if len(unused) >= 12 else all_items
+        sampled = random.sample(candidates, k=min(12, len(candidates)))
+        seeds[lang] = sampled
+        print(
+            f"✅ [{lang.upper()}] 素材庫共 {len(all_items)} 筆（未用 {len(unused)} 筆），"
+            f"抽樣 {len(seeds[lang])} 則（含新舊素材）供寫作參考"
+        )
+
+    save_rss_pool(saved_pool)
     return seeds
 
 
@@ -348,17 +452,22 @@ def summarize_zh_subtitle(section: dict, fallback_lang_label: str) -> str:
 
 
 # ==========================================
-# 5. Gemini 文章生成（已整合 GEPT 中級 / JLPT N3 / CEFR B1 分級規範）
+# 5. Gemini 文章生成（已整合歷史避重、新舊素材與分級規範）
 # ==========================================
 def generate_trilingual_digest(seeds: dict) -> dict:
     day_index = NOW.toordinal()
     angle = ANGLE_POOL[day_index % len(ANGLE_POOL)]
     angle_name = angle["name"].format(md_zh=MONTH_DAY_ZH, md_en=MONTH_DAY_EN)
     angle_instruction = angle["instruction"]
+    recent_published = load_recent_published_titles(limit_issues=12)
 
-    cross_inspiration = [s for s in seeds["en"] if s["source"] in {
-        "SoraNews24", "Unseen Japan", "Tokyo Weekender", "Spoon & Tamago", "FluentU Japanese", "Vietnam News Society"
-    }][:3]
+    cross_inspiration = [
+        s for s in seeds["en"]
+        if s["source"] in {
+            "SoraNews24", "Unseen Japan", "Tokyo Weekender",
+            "Spoon & Tamago", "FluentU Japanese", "Vietnam News Society"
+        }
+    ][:3]
 
     prompt = f"""
 你是一位擅長說故事、觀察細膩的多語專欄作家與語言教練。今天是 {TODAY_STR}（{MONTH_DAY_ZH} / {MONTH_DAY_EN}）。
@@ -367,42 +476,48 @@ def generate_trilingual_digest(seeds: dict) -> dict:
 ### 今日寫作切角：{angle_name}
 {angle_instruction}
 
-### 核心寫作要求（務必嚴格遵守）：
-1. **拒絕空泛與說教**：
-  - 絕對不要寫「這展現了文化之美」「隨著時代變遷」「令人深思」這類空洞套話。
-  - 每篇必須鎖定 **單一具體事件、歷史同月同日真實故事、或具體的生活/飲食/節慶場景**，寫出清楚的「誰、在哪裡、做了什麼、有什麼具體細節或有趣轉折」。
-  - 若引用歷史上 {MONTH_DAY_ZH} 的事件，必須是真實確切的歷史事件，不可杜撰年份或虛構人物。
-2. **三語難度分級規範（降低閱讀負擔，提升學習成就感）**：
-  - **英文（en）— 目標約「全民英檢 GEPT 中級」**：
-    - 句長適中、主從句結構清楚，避免過度複雜的倒裝、艱深分詞構句或冗長修飾語堆疊。
-    - 詞彙以常見新聞與日常／職場核心字彙為主；遇到較難詞彙或專有名詞時，透過自然上下文或簡短同位語帶出意思，不硬塞艱澀學術字。
-    - 精選詞彙（`vocab`）也以 GEPT 中級左右實用單字／片語為主。
-  - **日文（ja）— 目標約「JLPT N3」**：
-    - 文法與句型以 N4～N3 常見表現為主（如原因理由、對比、傳聞、假設、輕微推測等），減少 N1/N2 偏書面或硬派敬語的文言結構。
-    - 詞彙與漢字貼近日常與基礎新聞閱讀，避免冷僻生硬的抽象詞彙；段落節奏明快。
-    - 精選詞彙（`vocab`）以 N3 程度常用詞彙為主。
-  - **越南文（vi）— 目標約「CEFR B1」**：
-    - 句型自然連貫，能清楚交代事件背景、因果關係與人物行動／觀點，避免過度口語碎念或過於艱深的文言／專業術語。
-    - 詞彙聚焦在生活、社會、文化與日常時事的中階核心詞彙；遇到較專業或抽象的詞彙時，用簡單說明句帶出重點。
-    - 精選詞彙（`vocab`）以 B1 程度實用詞彙為主。
-3. **篇幅設定（約 150 字左右）**：
-  - **英文（en）`content`**：約 **130～165 個英文單字（words）**，分成 2 個自然段落，敘事流暢、有畫面感。
-  - **日文（ja）`content`**：約 **160～220 個日文字元（含標點，不含 `<ruby>` 標籤字元）**，自然道地的書面生活敘事，分成 2 個段落。
-  - **越南文（vi）`content`**：約 **130～170 個越南文詞（words）**，自然道地、貼近日常，分成 2 個段落。
-  - **繁體中文全譯 `translation`**：每篇皆附通順自然的繁體中文翻譯，約 **150～200 個中文字**。**`translation` 欄位必須是繁體中文，絕對不可照抄原文（尤其是越南文篇的全譯必須翻成繁體中文，不可留成越南文）**。
-4. **三語題材互補、不要三篇寫同一件事**：
-  - 英文篇可從英文素材池挑選國際新聞、設計藝術或跨文化故事（也可結合今日切角）。
-  - 日文篇從日文素材池（或結合日本季節/生活/歷史同月同日切角）撰寫純正日文短文。
-  - 越南文篇從越南文素材池（或結合越南生活飲食/節慶/歷史同月同日切角）撰寫純正越南文短文。
-5. **日文標音規則（ja）**：
-  - 日文 `content` 中的**每一個漢字**都必須加上 `<ruby>漢字<rt>ふりがな</rt></ruby>` 標音，不可漏標任何一個漢字，也不可只標一半（片假名、平假名、標點與數字不需加 ruby；漢字之間不要多加空白）。
-  - `audio_text` 則提供「完全不含 HTML 標籤」的純日文文本供 TTS 朗讀。
-6. **越南文純淨度規則（vi）**：
-  - 越南文 `title`、`content`、`audio_text`、`vocab.word`、`vocab.example` **必須 100% 為純正越南文**，嚴禁夾雜任何中文字、日文假名或無關英文單字；而 `vi.translation`、`vocab.meaning`、`vocab.example_zh` 則必須為**繁體中文**。
-7. **精選詞彙（vocab）**：
-  - 每種語言挑出 **4 個** 最值得學習的關鍵詞彙或片語，附上詞性（`pos`：如 n. / v. / adj. / adv. / phr.）、繁體中文釋義（`meaning`），以及一句與本文情境相關的短例句（`example`）與例句中文翻譯（`example_zh`）。
+### 近期已出刊主題（務必避開相同事件、相同主軸或高度重複的題材，即使是不同媒體的報導也請跳過）：
+- **英文近期已出刊**：{json.dumps(recent_published["en"], ensure_ascii=False)}
+- **日文近期已出刊**：{json.dumps(recent_published["ja"], ensure_ascii=False)}
+- **越南文近期已出刊**：{json.dumps(recent_published["vi"], ensure_ascii=False)}
 
-### 參考素材池（請從中挑選最具體的一則發揮，勿將多則硬湊成大雜燴）：
+### 核心寫作要求（務必嚴格遵守）：
+1. **避免重複與空泛**：
+   - 素材池包含近期與較舊的條目（舊資訊也可使用），請優先挑選與「近期已出刊主題」**完全不同事件／不同題材**的一則來寫。
+   - 絕對不要寫「這展現了文化之美」「隨著時代變遷」「令人深思」這類空洞套話。
+   - 每篇必須鎖定 **單一具體事件、歷史同月同日真實故事、或具體的生活/飲食/節慶場景**，寫出清楚的「誰、在哪裡、做了什麼、有什麼具體細節或有趣轉折」。
+   - 若引用歷史上 {MONTH_DAY_ZH} 的事件，必須是真實確切的歷史事件，不可杜撰年份或虛構人物。
+2. **三語難度分級規範（降低閱讀負擔，提升學習成就感）**：
+   - **英文（en）— 目標約「全民英檢 GEPT 中級」**：
+     - 句長適中、主從句結構清楚，避免過度複雜的倒裝、艱深分詞構句或冗長修飾語堆疊。
+     - 詞彙以常見新聞與日常／職場核心字彙為主；遇到較難詞彙或專有名詞時，透過自然上下文或簡短同位語帶出意思，不硬塞艱澀學術字。
+     - 精選詞彙（`vocab`）也以 GEPT 中級左右實用單字／片語為主。
+   - **日文（ja）— 目標約「JLPT N3」**：
+     - 文法與句型以 N4～N3 常見表現為主（如原因理由、對比、傳聞、假設、輕微推測等），減少 N1/N2 偏書面或硬派敬語的文言結構。
+     - 詞彙與漢字貼近日常與基礎新聞閱讀，避免冷僻生硬的抽象詞彙；段落節奏明快。
+     - 精選詞彙（`vocab`）以 N3 程度常用詞彙為主。
+   - **越南文（vi）— 目標約「CEFR B1」**：
+     - 句型自然連貫，能清楚交代事件背景、因果關係與人物行動／觀點，避免過度口語碎念或過於艱深的文言／專業術語。
+     - 詞彙聚焦在生活、社會、文化與日常時事的中階核心詞彙；遇到較專業或抽象的詞彙時，用簡單說明句帶出重點。
+     - 精選詞彙（`vocab`）以 B1 程度實用詞彙為主。
+3. **篇幅設定（約 150 字左右）**：
+   - **英文（en）`content`**：約 **130～165 個英文單字（words）**，分成 2 個自然段落，敘事流暢、有畫面感。
+   - **日文（ja）`content`**：約 **160～220 個日文字元（含標點，不含 `<ruby>` 標籤字元）**，自然道地的書面生活敘事，分成 2 個段落。
+   - **越南文（vi）`content`**：約 **130～170 個越南文詞（words）**，自然道地、貼近日常，分成 2 個段落。
+   - **繁體中文全譯 `translation`**：每篇皆附通順自然的繁體中文翻譯，約 **150～200 個中文字**。**`translation` 欄位必須是繁體中文，絕對不可照抄原文（尤其是越南文篇的全譯必須翻成繁體中文，不可留成越南文）**。
+4. **三語題材互補、不要三篇寫同一件事**：
+   - 英文篇可從英文素材池挑選國際新聞、設計藝術或跨文化故事（也可結合今日切角）。
+   - 日文篇從日文素材池（或結合日本季節/生活/歷史同月同日切角）撰寫純正日文短文。
+   - 越南文篇從越南文素材池（或結合越南生活飲食/節慶/歷史同月同日切角）撰寫純正越南文短文。
+5. **日文標音規則（ja）**：
+   - 日文 `content` 中的**每一個漢字**都必須加上 `<ruby>漢字<rt>ふりがな</rt></ruby>` 標音，不可漏標任何一個漢字，也不可只標一半（片假名、平假名、標點與數字不需加 ruby；漢字之間不要多加空白）。
+   - `audio_text` 則提供「完全不含 HTML 標籤」的純日文文本供 TTS 朗讀。
+6. **越南文純淨度規則（vi）**：
+   - 越南文 `title`、`content`、`audio_text`、`vocab.word`、`vocab.example` **必須 100% 為純正越南文**，嚴禁夾雜任何中文字、日文假名或無關英文單字；而 `vi.translation`、`vocab.meaning`、`vocab.example_zh` 則必須為**繁體中文**。
+7. **精選詞彙（vocab）**：
+   - 每種語言挑出 **4 個** 最值得學習的關鍵詞彙或片語，附上詞性（`pos`：如 n. / v. / adj. / adv. / phr.）、繁體中文釋義（`meaning`），以及一句與本文情境相關的短例句（`example`）與例句中文翻譯（`example_zh`）。
+
+### 參考素材池（請從中挑選最具體且不重複的一則發揮，勿將多則硬湊成大雜燴）：
 - **英文素材（EN Seeds）**：
 {json.dumps(seeds["en"], ensure_ascii=False, indent=2)}
 
@@ -863,67 +978,45 @@ def update_manifest_and_pages(data: dict):
                     loaded = json.load(f)
                     if isinstance(loaded, list):
                         manifest = loaded
-            except Exception:
-                manifest = []
+            except Exception as e:
+                print(f"⚠️ 讀取 {manifest_path} 失敗：{e}")
 
-        manifest = [m for m in manifest if m.get("date") != ARTICLE_ID]
+        manifest = [item for item in manifest if item.get("date") != ARTICLE_ID]
         manifest.insert(0, {
             "date": ARTICLE_ID,
+            "display_date": TODAY_DISPLAY_DATE,
             "angle": data.get("angle", ""),
             "en_title": data.get("en", {}).get("title", ""),
             "ja_title": data.get("ja", {}).get("title", ""),
             "vi_title": data.get("vi", {}).get("title", ""),
-            "url": f"{ARTICLE_ID}.html",
-            "archive_url": f"archive/{ARTICLE_ID}.html",
         })
         with open(manifest_path, "w", encoding="utf-8") as f:
             json.dump(manifest, f, ensure_ascii=False, indent=2)
 
-        latest_json_path = os.path.join(OUTPUT_DIR, "latest.json")
-        with open(latest_json_path, "w", encoding="utf-8") as f:
+        latest_path = os.path.join(OUTPUT_DIR, "latest.json")
+        with open(latest_path, "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=2)
 
         today_html_path = os.path.join(OUTPUT_DIR, "today.html")
         with open(today_html_path, "w", encoding="utf-8") as f:
             f.write(build_article_html(data, is_archive=False))
 
-        index_html_path = os.path.join(OUTPUT_DIR, "index.html")
-        inject_card_into_index(index_html_path, build_index_card_html(data))
-    else:
-        print(f"🧪 試閱版模式 ({ARTICLE_ID})：已獨立產出 archive/{ARTICLE_ID}.html 與對應音檔，未更動正式版 latest.json 與首頁清單。")
+        card_html = build_index_card_html(data)
+        inject_card_into_index(os.path.join(OUTPUT_DIR, "index.html"), card_html)
 
 
-def is_article_already_generated() -> bool:
-    """若今日正式版（HTML、JSON、MP3）已完整存在，跳過生成以防重複執行覆蓋"""
-    if IS_TEST_VERSION or FORCE_REGENERATE:
-        return False
+def main():
+    archive_json_path = os.path.join(ARCHIVE_DIR, f"{ARTICLE_ID}.json")
+    if os.path.exists(archive_json_path) and not IS_TEST_VERSION and not FORCE_REGENERATE:
+        print(f"ℹ️ {ARTICLE_ID} 已存在於 {ARCHIVE_DIR}，略過重複生成（如需重產請設 FORCE_REGENERATE=true）。")
+        return
 
-    root_html = os.path.join(OUTPUT_DIR, f"{ARTICLE_ID}.html")
-    archive_json = os.path.join(ARCHIVE_DIR, f"{ARTICLE_ID}.json")
-    audio_en = os.path.join(AUDIO_DIR, f"{ARTICLE_ID}_en.mp3")
-
-    html_ok = os.path.exists(root_html) and os.path.getsize(root_html) > 1000
-    json_ok = os.path.exists(archive_json) and os.path.getsize(archive_json) > 500
-    audio_ok = os.path.exists(audio_en) and os.path.getsize(audio_en) > 1000
-
-    return html_ok and json_ok and audio_ok
-
-
-# ==========================================
-# 8. 主程式進入點
-# ==========================================
-async def main():
-    if is_article_already_generated():
-        print(f"⏭️ 今日正式版（{ARTICLE_ID}）已存在且完整，略過重複生成以防覆蓋。")
-        sys.exit(0)
-
-    print(f"🚀 開始執行 Daily Trilingual Digest 生成流程 ({ARTICLE_ID})...")
     seeds = gather_rss_seeds()
     data = generate_trilingual_digest(seeds)
-    await synthesize_all_audio(data)
+    asyncio.run(synthesize_all_audio(data))
     update_manifest_and_pages(data)
-    print(f"🎉 {ARTICLE_ID} 三語精選、音檔與歸檔更新完成！")
+    print(f"🎉 {ARTICLE_ID} 三語文章與相關檔案產出完成！")
 
 
 if __name__ == "__main__":
-    asyncio.run(main())
+    main()
