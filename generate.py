@@ -80,7 +80,10 @@ RSS_SOURCES = {
         {"name": "FluentU Japanese", "url": "https://www.fluentu.com/blog/japanese/feed/"},
     ],
     "ja": [
-        {"name": "NHK News", "url": "https://www3.nhk.or.jp/rss/news/cat0.xml"},
+        {"name": "NHK News 主要", "url": "https://www3.nhk.or.jp/rss/news/cat0.xml"},
+        {"name": "NHK 社会", "url": "https://www3.nhk.or.jp/rss/news/cat1.xml"},
+        {"name": "NHK 科学・文化", "url": "https://www3.nhk.or.jp/rss/news/cat3.xml"},
+        {"name": "NHK 暮らし・生活", "url": "https://www3.nhk.or.jp/rss/news/cat5.xml"},
         {"name": "苫小牧民報", "url": "https://www.tomamin.co.jp/feed"},
         {"name": "KBS World 日文今日新聞", "url": "http://world.kbs.co.kr/rss/rss_news.htm?lang=j&today=Y"},
         {"name": "KBS World 日文文化", "url": "http://world.kbs.co.kr/rss/rss_news.htm?lang=j&id=Cu"},
@@ -127,7 +130,7 @@ ANGLE_POOL = [
 ]
 
 # ==========================================
-# 3. RSS 素材抓取、累積池與歷史避重
+# 3. RSS 素材抓取、累積池與歷史關鍵字硬過濾
 # ==========================================
 def clean_html_text(raw_html: str, max_len: int = 280) -> str:
     if not raw_html:
@@ -236,10 +239,50 @@ def load_recent_published_titles(limit_issues: int = 12) -> dict:
     return recent_titles
 
 
+def extract_blocked_keywords(recent_titles: list) -> set:
+    """從近期已出刊標題中萃取出具辨識度的核心詞彙（漢字詞、片假名長詞、英文/越文長單字）。"""
+    stopwords = {
+        "日本", "韓国", "世界", "発表", "開催", "開始", "決定", "調査", "地域", "生活", "文化",
+        "伝統", "伝統的", "登録", "延長", "協定", "金融", "安定",
+        "ニュース", "について", "する", "なる", "ある", "いる", "こと", "ため", "など",
+        "Tokyo", "Japan", "World", "Daily", "News", "Public", "Winter", "During",
+        "across", "from", "with", "into", "over", "after", "before",
+    }
+    keywords = set()
+    for title in recent_titles:
+        # 日文/中文漢字詞（2字以上）與片假名詞（3字以上）
+        for w in re.findall(r"[\u4e00-\u9fff]{2,}|[\u30a0-\u30ff]{3,}", title):
+            if w not in stopwords:
+                keywords.add(w)
+        # 英文與越南文實詞（4字母以上）
+        for w in re.findall(r"[A-Za-zÀ-ỹ]{4,}", title):
+            if w not in stopwords and w.lower() not in stopwords:
+                keywords.add(w.lower())
+    return keywords
+
+
+def is_topic_repeated(item: dict, blocked_keywords: set) -> bool:
+    """只要候選新聞的標題或摘要命中近期已出刊核心詞彙，直接視為重複題材。"""
+    text = f"{item.get('title', '')} {item.get('summary', '')}"
+    text_lower = text.lower()
+    hits = 0
+    for kw in blocked_keywords:
+        if kw in text or kw in text_lower:
+            hits += 1
+            # 只要命中 1 個高辨識度日/中專有名詞（如 韓紙、ユネスコ、無形文化遺産）直接剔除
+            if len(kw) >= 2 and re.search(r"[\u4e00-\u9fff\u30a0-\u30ff]", kw):
+                return True
+            # 英文/越文命中 2 個以上核心字彙即剔除
+            if hits >= 2:
+                return True
+    return False
+
+
 def gather_rss_seeds() -> dict:
-    """合併新抓與舊累積的 RSS 素材（允許使用較舊條目），挑出候選池供寫作參考。"""
+    """合併新抓與舊累積的 RSS 素材（允許使用較舊條目），並硬性過濾掉近期已寫過的主題關鍵字。"""
     seeds = {"en": [], "ja": [], "vi": []}
     saved_pool = load_rss_pool()
+    recent_published = load_recent_published_titles(limit_issues=12)
 
     for lang, source_list in RSS_SOURCES.items():
         fresh_items = []
@@ -270,13 +313,17 @@ def gather_rss_seeds() -> dict:
 
         saved_pool[lang] = all_items
 
-        unused = [x for x in all_items if int(x.get("used_count", 0)) == 0]
-        candidates = unused if len(unused) >= 12 else all_items
-        sampled = random.sample(candidates, k=min(12, len(candidates)))
-        seeds[lang] = sampled
+        # 硬性過濾掉包含近期已出刊關鍵字的條目（例如「韓紙」「ユネスコ」會被直接剔除）
+        blocked = extract_blocked_keywords(recent_published.get(lang, []))
+        filtered_items = [x for x in all_items if not is_topic_repeated(x, blocked)]
+        pool_to_sample = filtered_items if len(filtered_items) >= 6 else all_items
+
+        unused = [x for x in pool_to_sample if int(x.get("used_count", 0)) == 0]
+        candidates = unused if len(unused) >= 10 else pool_to_sample
+        seeds[lang] = random.sample(candidates, k=min(10, len(candidates)))
         print(
-            f"✅ [{lang.upper()}] 素材庫共 {len(all_items)} 筆（未用 {len(unused)} 筆），"
-            f"抽樣 {len(seeds[lang])} 則（含新舊素材）供寫作參考"
+            f"✅ [{lang.upper()}] 素材庫 {len(all_items)} 筆 → 過濾重複後剩 {len(filtered_items)} 筆，"
+            f"抽樣 {len(seeds[lang])} 則供寫作參考"
         )
 
     save_rss_pool(saved_pool)
@@ -483,7 +530,7 @@ def generate_trilingual_digest(seeds: dict) -> dict:
 
 ### 核心寫作要求（務必嚴格遵守）：
 1. **避免重複與空泛**：
-   - 素材池包含近期與較舊的條目（舊資訊也可使用），請優先挑選與「近期已出刊主題」**完全不同事件／不同題材**的一則來寫。
+   - 素材池包含近期與較舊的條目（舊資訊也可使用），請優先挑選與「近期已出刊主題」**完全不同事件／不同題材**的一則來寫（特別注意：若歷史清單中已有韓紙、無形文化遺產或相同活動，絕對不可再選）。
    - 絕對不要寫「這展現了文化之美」「隨著時代變遷」「令人深思」這類空洞套話。
    - 每篇必須鎖定 **單一具體事件、歷史同月同日真實故事、或具體的生活/飲食/節慶場景**，寫出清楚的「誰、在哪裡、做了什麼、有什麼具體細節或有趣轉折」。
    - 若引用歷史上 {MONTH_DAY_ZH} 的事件，必須是真實確切的歷史事件，不可杜撰年份或虛構人物。
