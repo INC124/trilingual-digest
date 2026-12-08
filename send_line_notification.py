@@ -12,8 +12,35 @@ GROUP_ID = os.environ.get("LINE_GROUP_ID", "").strip()
 GROUP_IDS_RAW = os.environ.get("LINE_GROUP_IDS", "").strip()
 USER_ID = os.environ.get("LINE_USER_ID", "").strip()
 VERSION_SUFFIX = os.environ.get("VERSION_SUFFIX", "").strip()
+FORCE_NOTIFY = os.environ.get("FORCE_NOTIFY", "").strip().lower() in {"1", "true", "yes"}
 
 PAGES_BASE_URL = "https://inc124.github.io/trilingual-digest"
+NOTIFY_STATE_FILE = "notified_state.json"
+
+
+def load_notified_dates() -> set:
+    if not os.path.exists(NOTIFY_STATE_FILE):
+        return set()
+    try:
+        with open(NOTIFY_STATE_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        if isinstance(data, dict) and isinstance(data.get("sent_dates"), list):
+            return {str(d).strip() for d in data["sent_dates"] if str(d).strip()}
+        if isinstance(data, list):
+            return {str(d).strip() for d in data if str(d).strip()}
+    except Exception as e:
+        print(f"[WARN] 讀取 {NOTIFY_STATE_FILE} 失敗，改用空紀錄：{e}")
+    return set()
+
+
+def save_notified_date(date_str: str, existing_dates: set) -> None:
+    updated = sorted(set(existing_dates) | {date_str})[-60:]
+    try:
+        with open(NOTIFY_STATE_FILE, "w", encoding="utf-8") as f:
+            json.dump({"sent_dates": updated}, f, ensure_ascii=False, indent=2)
+        print(f"[INFO] 已更新 {NOTIFY_STATE_FILE} 紀錄正式版通知日期：{date_str}")
+    except Exception as e:
+        print(f"[WARN] 寫入 {NOTIFY_STATE_FILE} 失敗：{e}")
 
 
 def get_target_ids(is_test: bool) -> list:
@@ -162,15 +189,20 @@ def main():
         raise RuntimeError("缺少環境變數 LINE_CHANNEL_ACCESS_TOKEN")
 
     is_test = bool(VERSION_SUFFIX)
+    now = datetime.now(timezone(timedelta(hours=8)))
+    d_str = now.strftime("%Y-%m-%d")
+    article_id = f"{d_str}{VERSION_SUFFIX}"
+
+    notified_dates = load_notified_dates()
+    if not is_test and not FORCE_NOTIFY and d_str in notified_dates:
+        print(f"[INFO] 正式版 {d_str} 已發送過 LINE 通知，略過重複推播（如需強制重發請設 FORCE_NOTIFY=true）。")
+        return
+
     target_ids = get_target_ids(is_test)
     if not target_ids:
         if is_test:
             raise RuntimeError("測試模式需要設定環境變數 LINE_USER_ID 才能通知巡檢機器人")
         raise RuntimeError("缺少環境變數 LINE_GROUP_IDS、LINE_GROUP_ID 或 LINE_USER_ID")
-
-    now = datetime.now(timezone(timedelta(hours=8)))
-    d_str = now.strftime("%Y-%m-%d")
-    article_id = f"{d_str}{VERSION_SUFFIX}"
 
     if is_test:
         article_url = f"{PAGES_BASE_URL}/archive/{article_id}.html"
@@ -235,6 +267,9 @@ def main():
             msg = f"推播至 {target_id} 失敗（HTTP {e.code}）：{err_body}"
             print(f"[ERROR] {msg}")
             errors.append(msg)
+
+    if success_count > 0 and not is_test:
+        save_notified_date(d_str, notified_dates)
 
     if success_count == 0 and errors:
         raise RuntimeError("所有目標皆推播失敗：" + " | ".join(errors))
