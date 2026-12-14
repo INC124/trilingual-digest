@@ -1,123 +1,123 @@
 {
-  "date": "2026-12-11",
-  "angle": "歷史上同月同日（12月11日 / December 11）的真實事件或文化里程碑",
+  "date": "2026-12-15",
+  "angle": "歷史上同月同日（12月15日 / December 15）的真實事件或文化里程碑",
   "en": {
     "level": "GEPT Intermediate",
-    "source_note": "Tokyo Weekender",
-    "title": "Figure Skating Duo 'Rikuryu' Wins Japan's Top Buzzword Award",
-    "zh_title": "花滑雙人組瑞龍獲選日本年度流行語大獎",
-    "content": "Figure skating duo Riku Miura and Ryuichi Kihara, affectionately known together as 'Rikuryu,' have claimed the top spot on Japan's official buzzword list for 2026. This recognition caps off an unforgettable year for the pair, who captured the gold medal at the Milano Cortina Winter Games in February and later shared their engagement news with eager fans.\n\nTheir journey to the top has resonated deeply across Japan, inspiring many with their teamwork, dedication, and chemistry both on and off the ice. As winter settles in, their inspiring success continues to bring warmth and excitement to sports enthusiasts nationwide.",
-    "audio_text": "Figure skating duo Riku Miura and Ryuichi Kihara, affectionately known together as Rikuryu, have claimed the top spot on Japan's official buzzword list for 2026. This recognition caps off an unforgettable year for the pair, who captured the gold medal at the Milano Cortina Winter Games in February and later shared their engagement news with eager fans. Their journey to the top has resonated deeply across Japan, inspiring many with their teamwork, dedication, and chemistry both on and off the ice. As winter settles in, their inspiring success continues to bring warmth and excitement to sports enthusiasts nationwide.",
-    "translation": "花式滑冰雙人組合三浦璃來與木原龍一被親切地稱為「瑞龍」，他們奪下了2026年日本官方流行語大賞的第一名。這項肯定為這對搭檔劃下了難忘的一年，他們在2月的米蘭科爾蒂納冬季奧運會上奪得金牌，隨後又與熱切的粉絲們分享了訂婚的好消息。他們登頂的旅程在日本引起了深刻共鳴，其在冰上與冰下的團隊合作、奉獻精神以及默契鼓舞了許多人。隨著冬意漸濃，他們激勵人心的成功持續為全國的體育愛好者帶來溫暖與興奮。",
+    "source_note": "SoraNews24",
+    "title": "Starbucks Japan Unveils New Year Lucky Charms Created by Artisans",
+    "zh_title": "星巴克日本推出由傳統工藝大師打造的新年招福小物",
+    "content": "As the winter holidays approach, Starbucks Japan has teamed up with a traditional doll-making studio to launch a special collection of New Year lucky charms. Among these festive items is a charming cherry blossom beckoning cat crafted by artisans from Kyoto. This collaboration aims to keep local cultural customs alive in a modern retail space.\n\nCraftsmanship plays an important role in bringing these unique items to life. Each piece reflects centuries of traditional design while fitting perfectly into contemporary coffee shops. Customers visiting stores across the country can purchase these seasonal decorations to welcome the upcoming year with good fortune and artistic flair.",
+    "audio_text": "As the winter holidays approach, Starbucks Japan has teamed up with a traditional doll-making studio to launch a special collection of New Year lucky charms. Among these festive items is a charming cherry blossom beckoning cat crafted by artisans from Kyoto. This collaboration aims to keep local cultural customs alive in a modern retail space. Craftsmanship plays an important role in bringing these unique items to life. Each piece reflects centuries of traditional design while fitting perfectly into contemporary coffee shops. Customers visiting stores across the country can purchase these seasonal decorations to welcome the upcoming year with good fortune and artistic flair.",
+    "translation": "隨著冬季假期臨近，日本星巴克與傳統玩偶製作工坊合作，推出了全新系列的迎新春幸運小物。這些節慶商品中，最引人注目的是由京都工藝師傅精心打造的櫻花招財貓。這項合作旨在現代零售空間中延續在地文化習俗。工藝在賦予這些獨特商品生命力方面扮演了重要角色。每件作品都反映了數百年的傳統設計，同時完美融入當代的咖啡館氛圍中。造訪全國各家門市的顧客可以購買這些季節裝飾，帶著好運與藝術氣息迎接新的一年。",
     "vocab": [
       {
-        "word": "duo",
+        "word": "collaboration",
         "pos": "n.",
-        "meaning": "二人組、雙人搭檔",
-        "example": "The figure skating duo performed a flawless routine at the competition.",
-        "example_zh": "這組花式滑冰雙人組在比賽中表演了完美的套路。"
+        "meaning": "合作，協力",
+        "example": "This successful collaboration brings traditional art into modern daily life.",
+        "example_zh": "這次成功的合作將傳統藝術帶入現代日常生活。"
       },
       {
-        "word": "recognition",
+        "word": "artisan",
         "pos": "n.",
-        "meaning": "認可、表彰",
-        "example": "She finally received national recognition for her hard work.",
-        "example_zh": "她的努力終於獲得了全國的表彰。"
+        "meaning": "工匠，手藝人",
+        "example": "Skilled artisans handcrafted every single doll for the holiday season.",
+        "example_zh": "熟練的工匠為這個假期手工製作了每一個玩偶。"
       },
       {
-        "word": "engagement",
-        "pos": "n.",
-        "meaning": "訂婚",
-        "example": "The happy couple announced their engagement last weekend.",
-        "example_zh": "這對幸福的情侶上週末宣布了訂婚喜訊。"
+        "word": "contemporary",
+        "pos": "adj.",
+        "meaning": "當代的，現代的",
+        "example": "The cafe blends traditional elements with contemporary interior design.",
+        "example_zh": "這間咖啡館將傳統元素與當代室內設計完美融合。"
       },
       {
-        "word": "enthusiast",
+        "word": "fortune",
         "pos": "n.",
-        "meaning": "愛好者、熱衷者",
-        "example": "Fitness enthusiasts gather at the park every morning.",
-        "example_zh": "健身愛好者每天早上都會聚集在公園。"
+        "meaning": "好運，財富",
+        "example": "Many people display lucky cats in their shops to bring in good fortune.",
+        "example_zh": "許多人在店裡擺放招財貓來帶來好運。"
       }
     ]
   },
   "ja": {
     "level": "JLPT N3",
-    "source_note": "KBS World 日文文化",
-    "title": "韓国の大学教授が選んだ今年の四字熟語「無恥之恥」",
-    "zh_title": "南韓大學教授選出今年代表四字熟語「無恥之恥」",
-    "content": "<ruby>韓国<rt>かんこく</rt></ruby>の<ruby>大学教授<rt>だいがくきょうじゅ</rt></ruby>らは、ことしの<ruby>社会<rt>しゃかい</rt></ruby>を<ruby>象徴<rt>しょうちょう</rt></ruby>する<ruby>四字熟語<rt>よじじゅくご</rt></ruby>として「<ruby>無恥之恥<rt>むちのち</rt></ruby>」を<ruby>選<rt>えら</rt></ruby>びました。この<ruby>言葉<rt>ことば</rt></ruby>は、<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>古典<rt>こてん</rt></ruby>に<ruby>由来<rt>ゆらい</rt></ruby>し、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>過<rt>あやま</rt></ruby>ちを<ruby>認<rt>みと</rt></ruby>めてそれを<ruby>恥<rt>Hji</rt></ruby><ruby>恥<rt>は</rt></ruby>じることの<ruby>大切<rt>たいせつ</rt></ruby>さを<ruby>伝<rt>つた</rt></ruby>えています。\n\n<ruby>調査<rt>ちょうさ</rt></ruby>によると、<ruby>多数<rt>多数</rt></ruby>の<ruby>教授<rt>きょうじゅ</rt></ruby>がこの<ruby>言葉<rt>ことば</rt></ruby>に<ruby>投票<rt>とうひょう</rt></ruby>しました。<ruby>今年<rt>ことし</rt></ruby>のさまざまな<ruby>出来事<rt>できごと</rt></ruby>を<ruby>通<rt>とお</rt></ruby>して、<ruby>社会<rt>しゃかい</rt></ruby>のリーダーたちに<ruby>厳<rt>きび</rt></ruby>しい<ruby>姿勢<rt>しせい</rt></ruby>と<ruby>反省<rt>はんせい</rt></ruby>を<ruby>求<rt>もと</rt></ruby>める<ruby>声<rt>こえ</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>まっています。",
-    "audio_text": "韓国の大学教授らは、ことしの社会を象徴する四字熟語として無恥之恥を選びました。この言葉は、中国の古典に由来し、自分の過ちを認めてそれを恥じることの大切さを伝えています。調査によると、多数の教授がこの言葉に投票しました。今年のさまざまな出来事を通して、社会のリーダーたちに厳しい姿勢と反省を求める声が強まっています。",
-    "translation": "南韓的大學教授們選擇了「無恥之恥」作為象徵今年社會的四字熟語。這個詞源自中國古典，傳達了承認自身過錯並引以為恥的重要意義。根據調查，多數教授都投給了這個詞。透過今年的各種事件，要求社會領導者展現嚴格態度與反省的聲音正在增強。",
+    "source_note": "NHK 暮らし・生活",
+    "title": "年末の外国為替市場で円高が進む理由",
+    "zh_title": "年末外匯市場日圓升值的原因解析",
+    "content": "<ruby>年末<rt>ねんまつ</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>え、<ruby>外国<rt>がいこく</rt></ruby><ruby>為替<rt>かわせ</rt></ruby><ruby>市場<rt>しじょう</rt></ruby>では<ruby>投資家<rt>とうしか</rt></ruby>たちの<ruby>動<rt>うご</rt></ruby>きが<ruby>活発<rt>かっぱつ</rt></ruby>になっています。<ruby>最近<rt>さいきん</rt></ruby>の<ruby>統計<rt>とうけい</rt></ruby><ruby>発表<rt>はっぴょう</rt></ruby>により、アメリカの<ruby>労働<rt>ろうどう</rt></ruby><ruby>市場<rt>しじょう</rt></ruby>の<ruby>勢<rt>いきお</rt></ruby>いがやや<ruby>弱<rt>よわ</rt></ruby>まっていることが<ruby>明<rt>あき</rt></ruby>らかになりました。<ruby>結果<rt>\nけっか</rt></ruby>として、ドルを<ruby>売<rt>う</rt></ruby>って<ruby>円<rt>えん</rt></ruby>を<ruby>買<rt>か</rt></ruby>う<ruby>取<rt>と</rt></ruby>り<ruby>引<rt>ひき</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えています。\n\nこうした<ruby>市場<rt>しじょう</rt></ruby>の<ruby>変化<rt>へんか</rt></ruby>は、<ruby>私<rt>わたし</rt></ruby>たちの<ruby>日常<rt>にちじょう</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>や<ruby>旅行<rt>りょこう</rt></ruby>の<ruby>計画<rt>けいかく</rt></ruby>にも<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えています。<ruby>専門家<rt>せんもんか</rt></ruby>は、これからの<ruby>経済<rt>けいざい</rt></ruby><ruby>動向<rt>どうこう</rt></ruby>を<ruby>慎重<rt>しんちょう</rt></ruby>に<ruby>見守<rt>みまも</rt></ruby>る<ruby>必要<rt>ひつよう</rt></ruby>があると<ruby>指摘<rt>してき</rt></ruby>しています。<ruby>世界中<rt>せかいじゅう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>々が、<ruby>新<rt>あたら</rt></ruby>しい<ruby>年<rt>とし</rt></ruby>の<ruby>安定<rt>あんてい</rt></ruby>した<ruby>経済<rt>けいざい</rt></ruby>を<ruby>期待<rt>きたい</rt></ruby>しています。",
+    "audio_text": "年末を迎え、外国為替市場では投資家たちの動きが活発になっています。最近の統計発表により、アメリカの労働市場の勢いがやや弱まっていることが明らかになりました。結果として、ドルを売って円を買う取引が増えています。こうした市場の変化は、私たちの日常の生活や旅行の計画にも少しずつ影響を与えています。専門家は、これからの経済動向を慎重に見守る必要があると指摘しています。世界中の人々が、新しい年の安定した経済を期待しています。",
+    "translation": "迎來年末，外匯市場上投資者的動向變得十分活躍。最近的統計數據表明，美國勞動市場的勢頭有所減弱。因此，賣出美元買入日圓的交易正在增加。市場的這些變化也逐漸影響著我們的日常生活和旅遊計畫。專家指出，有必要審慎關注未來的經濟動向。世界各地的人們都在期盼新的一年經濟能夠保持穩定。",
     "vocab": [
       {
-        "word": "象徴する（しょうちょうする）",
-        "pos": "動詞",
-        "meaning": "象徵",
-        "example": "このモニュメントは平和を象徴しています。",
-        "example_zh": "這個紀念碑象徵著和平。"
+        "word": "外国為替（がいこくかわせ）",
+        "pos": "名詞",
+        "meaning": "外匯",
+        "example": "外国為替市場の動きを毎日チェックしています。",
+        "example_zh": "我每天都在查看外匯市場的動態。"
       },
       {
-        "word": "由来（ゆらい）",
+        "word": "投資家（とうしか）",
         "pos": "名詞",
-        "meaning": "由來、起源",
-        "example": "その古い伝統の由来について調べました。",
-        "example_zh": "我調查了那個古老傳統的由來。"
+        "meaning": "投資者",
+        "example": "投資家たちは新しい経済統計に注目しています。",
+        "example_zh": "投資者們正關注著新的經濟統計數據。"
       },
       {
-        "word": "過ち（あやまち）",
+        "word": "影響（えいきょう）",
         "pos": "名詞",
-        "meaning": "過錯、錯誤",
-        "example": "自分の過ちを素直に認めることが大切です。",
-        "example_zh": "坦承自己的過錯是很重要的。"
+        "meaning": "影響",
+        "example": "為替の変動は私たちの生活に大きな影響を与えます。",
+        "example_zh": "匯率的波動對我們的生活有很大的影響。"
       },
       {
-        "word": "姿勢（しせい）",
+        "word": "専門家（せんもんか）",
         "pos": "名詞",
-        "meaning": "態度、姿勢",
-        "example": "会社は問題に対して真摯な姿勢を見せました。",
-        "example_zh": "公司對這個問題展現了真誠的態度。"
+        "meaning": "專家",
+        "example": "専門家が今年の経済を詳しく分析しました。",
+        "example_zh": "專家詳細分析了今年的經濟情況。"
       }
     ]
   },
   "vi": {
     "level": "CEFR B1",
-    "source_note": "Gia đình & Xã hội",
-    "title": "Công thức làm bánh phồng tôm tự làm tại Hy Lạp",
-    "zh_title": "旅居希臘的越南媽媽自製蝦餅美味秘訣",
-    "content": "Không thể tìm mua được những chiếc bánh phồng tôm quen thuộc tại thành phố Thessaloniki, chị Trúc Quỳnh đã quyết định tự mày mò công thức để làm món ăn mà các con yêu thích. Bằng sự khéo léo và kiên nhẫn, chị đã thử nghiệm nhiều lần để tìm ra tỉ lệ nguyên liệu hoàn hảo nhất cho món ăn vặt này. Nhờ vào sự sáng tạo nhỏ trong căn bếp gia đình, những mẻ bánh phồng tôm giòn rụm và thơm ngon đã ra đời. Câu chuyện này mang lại cảm giác ấm áp cho nhiều người, đồng thời nhắc nhở rằng hương vị quê hương luôn có thể được tái hiện ở bất cứ nơi đâu trên thế giới.",
-    "audio_text": "Không thể tìm mua được những chiếc bánh phồng tôm quen thuộc tại thành phố Thessaloniki, chị Trúc Quỳnh đã quyết định tự mày mò công thức để làm món ăn mà các con yêu thích. Bằng sự khéo léo và kiên nhẫn, chị đã thử nghiệm nhiều lần để tìm ra tỉ lệ nguyên liệu hoàn hảo nhất cho món ăn vặt này. Nhờ vào sự sáng tạo nhỏ trong căn bếp gia đình, những mẻ bánh phồng tôm giòn rụm và thơm ngon đã ra đời. Câu chuyện này mang lại cảm giác ấm áp cho nhiều người, đồng thời nhắc nhở rằng hương vị quê hương luôn có thể được tái hiện ở bất cứ nơi đâu trên thế giới.",
-    "translation": "在塞薩洛尼基市買不到熟悉的蝦餅後，竹瓊女士決定親自動手摸索食譜，為孩子們製作他們喜愛的美食。憑藉著巧手與耐心，她多次嘗試，終於找出了這道零食最完美的原料比例。透過家庭廚房裡的小小創造力，一鍋鍋酥脆美味的蝦餅誕生了。這個故事為許多人帶來了溫馨感，同時也提醒著人們，家鄉的味道隨時隨地都可以在世界任何角落重現。",
+    "source_note": "Thanh Niên",
+    "title": "Sở Giáo dục và Đào tạo Thành phố Hồ Chí Minh siết chặt quy định kiểm tra chung",
+    "zh_title": "胡志明市教育培訓局收緊聯合考試相關規定",
+    "content": "Sở Giáo dục và Đào tạo Thành phố Hồ Chí Minh vừa đưa ra những hướng dẫn cụ thể về việc kiểm tra theo đề chung trong các trường học. Cơ quan quản lý yêu cầu hiệu trưởng các trường phải chịu trách nhiệm tuyệt đối về công tác bảo mật đề thi. Điều này nhằm đảm bảo tính công bằng và nghiêm túc cho toàn bộ học sinh. Bên cạnh đó, các trường tuyệt đối không được làm phát sinh thêm bất kỳ chi phí nào cho phụ huynh và học sinh trong quá trình tổ chức. Những quy định mới này nhận được sự đồng tình lớn từ xã hội, giúp giảm bớt gánh nặng tài chính và mang lại một môi trường học tập minh bạch hơn cho các em.",
+    "audio_text": "Sở Giáo dục và Đào tạo Thành phố Hồ Chí Minh vừa đưa ra những hướng dẫn cụ thể về việc kiểm tra theo đề chung trong các trường học. Cơ quan quản lý yêu cầu hiệu trưởng các trường phải chịu trách nhiệm tuyệt đối về công tác bảo mật đề thi. Điều này nhằm đảm bảo tính công bằng và nghiêm túc cho toàn bộ học sinh. Bên cạnh đó, các trường tuyệt đối không được làm phát sinh thêm bất kỳ chi phí nào cho phụ huynh và học sinh trong quá trình tổ chức. Những quy định mới này nhận được sự đồng tình lớn từ xã hội, giúp giảm bớt gánh nặng tài chính và mang lại một môi trường học tập minh bạch hơn cho các em.",
+    "translation": "胡志明市教育培訓局最近針對學校的聯合考試發布了具體指導方針。管理機關要求各校校長必須對試卷的保密工作負起絕對責任。此舉旨在確保全體學生的公平性與考試嚴肅性。此外，各校在組織考試過程中，絕對不得衍生出任何額外的家長與學生費用。這些新規定獲得社會的大力支持，有助於減輕財務負擔，並為學生們帶來更透明的學習環境。",
     "vocab": [
       {
-        "word": "tự mày mò",
-        "pos": "phr.",
-        "meaning": "自行摸索、鑽研",
-        "example": "Anh ấy tự mày mò sửa chiếc xe máy cũ của mình.",
-        "example_zh": "他自己摸索修理他那輛舊機車。"
+        "word": "bảo mật",
+        "pos": "v.",
+        "meaning": "保密",
+        "example": "Nhà trường phải đảm bảo tính bảo mật tuyệt đối cho đề thi.",
+        "example_zh": "學校必須確保考試試卷絕對保密。"
       },
       {
-        "word": "khéo léo",
+        "word": "công bằng",
         "pos": "adj.",
-        "meaning": "靈巧、精巧",
-        "example": "Cô ấy rất khéo léo trong việc làm đồ thủ công.",
-        "example_zh": "她在製作手工藝品方面非常靈巧。"
+        "meaning": "公平",
+        "example": "Giáo viên luôn tạo ra môi trường học tập công bằng cho mọi học sinh.",
+        "example_zh": "老師總是為所有學生創造公平的學習環境。"
       },
       {
-        "word": "giòn rụm",
-        "pos": "adj.",
-        "meaning": "酥脆",
-        "example": "Những chiếc bánh quy mới nướng đều giòn rụm.",
-        "example_zh": "剛烤好的餅乾都非常酥脆。"
-      },
-      {
-        "word": "quê hương",
+        "word": "chi phí",
         "pos": "n.",
-        "meaning": "家鄉、故鄉",
-        "example": "Dù đi xa đến đâu, anh ấy vẫn luôn nhớ về quê hương.",
-        "example_zh": "無論走得多遠，他總是心懷家鄉。"
+        "meaning": "費用，開支",
+        "example": "Nhà nước cố gắng giảm bớt chi phí giáo dục cho các gia đình.",
+        "example_zh": "國家努力減輕各家庭的教育開支。"
+      },
+      {
+        "word": "minh bạch",
+        "pos": "adj.",
+        "meaning": "透明的，清廉的",
+        "example": "Mọi hoạt động tài chính của trường đều phải minh bạch.",
+        "example_zh": "學校的所有財務活動都必須公開透明。"
       }
     ]
   },
-  "article_id": "2026-12-11",
+  "article_id": "2026-12-15",
   "is_test": false
 }
