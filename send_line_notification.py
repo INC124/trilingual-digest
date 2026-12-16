@@ -16,6 +16,7 @@ FORCE_NOTIFY = os.environ.get("FORCE_NOTIFY", "").strip().lower() in {"1", "true
 
 PAGES_BASE_URL = "https://inc124.github.io/trilingual-digest"
 NOTIFY_STATE_FILE = "notified_state.json"
+PUBLISH_WEEKDAYS = {1, 4}  # 台灣時間：週二 (1)、週五 (4)
 
 
 def load_notified_dates() -> set:
@@ -83,7 +84,7 @@ def parse_titles_from_html(raw_html: str) -> dict:
         sec_cards = re.findall(
             r'<section\b[^>]*\bid="sec-(en|ja|vi)"[^>]*>(.*?)</section>',
             raw_html,
-            flags=re.DOTALL | re.IGNORECASE,
+            flags=re.IGNORECASE | re.DOTALL,
         )
         for lang, card_html in sec_cards:
             h2_match = re.search(r"<h2\b[^>]*>(.*?)</h2>", card_html, flags=re.DOTALL | re.IGNORECASE)
@@ -193,6 +194,11 @@ def main():
     d_str = now.strftime("%Y-%m-%d")
     article_id = f"{d_str}{VERSION_SUFFIX}"
 
+    # 正式版僅在每週二、五推播（除非明確設定 FORCE_NOTIFY=true）
+    if not is_test and not FORCE_NOTIFY and now.weekday() not in PUBLISH_WEEKDAYS:
+        print(f"[INFO] 今天 ({d_str}) 不是每週二、五發布日，略過正式版推播（如需強制發送請設 FORCE_NOTIFY=true）。")
+        return
+
     notified_dates = load_notified_dates()
     if not is_test and not FORCE_NOTIFY and d_str in notified_dates:
         print(f"[INFO] 正式版 {d_str} 已發送過 LINE 通知，略過重複推播（如需強制重發請設 FORCE_NOTIFY=true）。")
@@ -216,7 +222,7 @@ def main():
 
     if is_test:
         message_text = (
-            f"🧪 [巡檢試閱版] Daily Trilingual Digest ({article_id})\n"
+            f"🧪 [巡檢試閱版] Trilingual Digest ({article_id})\n"
             f"（已略過讀者群組，僅通知巡檢機器人）\n\n"
             f"🇬🇧 EN：{en_title}\n"
             f"🇯🇵 JA：{ja_title}\n"
@@ -225,7 +231,7 @@ def main():
         )
     else:
         message_text = (
-            f"📰 您好！本期的 Daily Trilingual Digest ({d_str}) 文章已準備好囉：\n\n"
+            f"📰 您好！本週二、五精選 Trilingual Digest ({d_str}) 三語文章已出爐：\n\n"
             f"🇬🇧 EN：{en_title}\n"
             f"🇯🇵 JA：{ja_title}\n"
             f"🇻🇳 VI：{vi_title}\n\n"
