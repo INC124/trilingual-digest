@@ -1,10 +1,7 @@
 name: Trilingual Digest Auto Generator
 
 on:
-  schedule:
-    # UTC 21:45 (週一、週四) = 台灣時間 05:45 (週二、週五)
-    - cron: '45 21 * * 1,4'
-  workflow_dispatch: # 允許在 GitHub 網頁上手動點擊按鈕立即測試執行
+  workflow_dispatch: # 僅由外部巡檢員或手動觸發執行
     inputs:
       version_suffix:
         description: '試閱版本後綴（輸入 v1 產出 2026-11-20v1 且只通知巡檢機器人；留空則為正式版）'
@@ -36,7 +33,7 @@ jobs:
       - name: Generate daily news and MP3 audio
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          IS_MANUAL_RUN: ${{ github.event_name == 'workflow_dispatch' }}
+          IS_MANUAL_RUN: "true"
           VERSION_SUFFIX: ${{ github.event.inputs.version_suffix || '' }}
         run: python generate.py
 
@@ -60,3 +57,12 @@ jobs:
           LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
           VERSION_SUFFIX: ${{ github.event.inputs.version_suffix || '' }}
         run: python send_line_notification.py
+```[cite: 3]
+
+你可以直接把這份內容貼回 `.github/workflows/daily.yml` 並提交[cite: 3]。接下來如果要調整每週二、五的 LINE 推播文字或加上防重複通知邏輯，隨時把 `send_line_notification.py` 貼給我就可以！
+
+<ElicitationsGroup message="接下來想繼續處理哪一塊？">
+  <Elicitation label="修改每週二、五 LINE 推播文字" query="幫我把 send_line_notification.py 裡的週二、五 LINE 推播文字改掉。"/>
+  <Elicitation label="加上防重複推播機制" query="幫我在 send_line_notification.py 加上防重複推播檢查，避免同一期通知兩次。"/>
+  <Elicitation label="確認外部巡檢員觸發設定" query="外部巡檢員要怎麼設定才能正確觸發這個 workflow_dispatch？"/>
+</ElicitationsGroup>
