@@ -518,7 +518,7 @@ def generate_trilingual_digest(seeds: dict) -> dict:
 
     prompt = f"""
 你是一位擅長說故事、觀察細膩的多語專欄作家與語言教練。今天是 {TODAY_STR}（{MONTH_DAY_ZH} / {MONTH_DAY_EN}）。
-請為「Daily Trilingual Digest（每日三語精選）」撰寫今天的 **英文（en）、日文（ja）、越南文（vi）** 三篇短文。
+請為「Trilingual Digest（三語精選）」撰寫今天的 **英文（en）、日文（ja）、越南文（vi）** 三篇短文。
 
 ### 今日寫作切角：{angle_name}
 {angle_instruction}
@@ -847,7 +847,7 @@ def build_article_html(data: dict, is_archive: bool = False) -> str:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daily Trilingual Digest - {ARTICLE_ID}</title>
+  <title>Trilingual Digest - {ARTICLE_ID}</title>
   <style>
     :root {{
       --bg: #f8f9fa; --card: #ffffff; --text: #1f2937; --muted: #6b7280;
@@ -920,7 +920,7 @@ def build_article_html(data: dict, is_archive: bool = False) -> str:
         <a href="{home_link}">← 返回首頁與歷史總覽</a>
         <span>{ARTICLE_ID}</span>
       </div>
-      <h1>Daily Trilingual Digest 每日三語精選</h1>
+      <h1>Trilingual Digest 三語精選</h1>
       <div class="meta">
         <span>今日切角：{data.get('angle', '')}</span>
         <span>• 閱讀 <strong id="stat-views">-</strong></span>
