@@ -14,26 +14,27 @@ OUTPUT_DIR = Path(".")
 MAX_ITEMS = 10
 SITE_BASE_URL = "https://inc124.github.io/trilingual-digest/"
 TZ_TAIPEI = timezone(timedelta(hours=8))
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 FEED_META = {
     "en": {
         "filename": "feed-en.xml",
-        "title": "Daily Trilingual Digest - English",
-        "description": "Daily English reading digest with vocabulary and examples.",
+        "title": "Trilingual Digest - English",
+        "description": "English reading digest with vocabulary and examples.",
         "language": "en-US",
         "vocab_heading": "Key Vocabulary",
     },
     "ja": {
         "filename": "feed-ja.xml",
-        "title": "Daily Trilingual Digest - 日本語",
-        "description": "毎日の日本語リーディング記事、語彙と例文。",
+        "title": "Trilingual Digest - 日本語",
+        "description": "日本語リーディング記事、語彙と例文。",
         "language": "ja-JP",
         "vocab_heading": "語彙と例文",
     },
     "vi": {
         "filename": "feed-vi.xml",
-        "title": "Daily Trilingual Digest - Tiếng Việt",
-        "description": "Bài đọc tiếng Việt hằng ngày kèm từ vựng và ví dụ.",
+        "title": "Trilingual Digest - Tiếng Việt",
+        "description": "Bài đọc tiếng Việt kèm từ vựng và ví dụ.",
         "language": "vi-VN",
         "vocab_heading": "Từ vựng & Ví dụ",
     },
@@ -106,20 +107,33 @@ def build_description_html(entry: dict[str, Any], meta: dict[str, str]) -> str:
     return "".join(parts)
 
 
+def _is_official_record(rec: dict[str, Any]) -> bool:
+    """只保留正式日期（YYYY-MM-DD）且非測試/試閱版本的紀錄。"""
+    if rec.get("is_test") is True:
+        return False
+    date_val = str(rec.get("date") or "").strip()
+    article_id = str(rec.get("article_id") or "").strip()
+    if not DATE_RE.match(date_val):
+        return False
+    if article_id and article_id != date_val:
+        return False
+    return True
+
+
 def _extract_records_from_json(path: Path) -> list[dict[str, Any]]:
     data = json.loads(path.read_text(encoding="utf-8"))
     if isinstance(data, dict):
         if isinstance(data.get("articles"), list):
-            return [d for d in data["articles"] if isinstance(d, dict)]
-        if "date" in data or "en" in data or "ja" in data or "vi" in data:
+            return [d for d in data["articles"] if isinstance(d, dict) and _is_official_record(d)]
+        if ("date" in data or "en" in data or "ja" in data or "vi" in data) and _is_official_record(data):
             return [data]
     elif isinstance(data, list):
-        return [d for d in data if isinstance(d, dict)]
+        return [d for d in data if isinstance(d, dict) and _is_official_record(d)]
     return []
 
 
 def load_recent_records() -> list[dict[str, Any]]:
-    """讀取 latest.json 與 archive/ 內的 JSON，依日期由新到舊去重並保留最新 MAX_ITEMS 篇。"""
+    """讀取 latest.json 與 archive/ 內的正式 JSON，依日期由新到舊去重並保留最新 MAX_ITEMS 篇。"""
     candidate_files: list[Path] = []
     if LATEST_JSON.exists():
         candidate_files.append(LATEST_JSON)
@@ -130,7 +144,7 @@ def load_recent_records() -> list[dict[str, Any]]:
     by_key: dict[str, dict[str, Any]] = {}
     for jf in candidate_files:
         for rec in _extract_records_from_json(jf):
-            key = str(rec.get("date") or rec.get("article_id") or "").strip()
+            key = str(rec.get("date") or "").strip()
             if not key:
                 continue
             if key not in by_key:
@@ -138,7 +152,7 @@ def load_recent_records() -> list[dict[str, Any]]:
 
     sorted_records = sorted(
         by_key.values(),
-        key=lambda r: str(r.get("date") or r.get("article_id") or ""),
+        key=lambda r: str(r.get("date") or ""),
         reverse=True,
     )
     return sorted_records[:MAX_ITEMS]
@@ -155,7 +169,10 @@ def render_rss_xml(lang: str, records: list[dict[str, Any]], build_time_str: str
         if not isinstance(lang_data, dict):
             continue
 
-        date_str = str(rec.get("date") or rec.get("article_id") or "").strip()
+        date_str = str(rec.get("date") or "").strip()
+        if not DATE_RE.match(date_str):
+            continue
+
         title = html.escape(strip_ruby(str(lang_data.get("title", ""))).strip())
         if not title:
             continue
